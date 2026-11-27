@@ -7426,7 +7426,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://www.nature.com/nature/journal/v528/n7581/full/nature15754.html"
           },
           {
             "value": {
@@ -10875,7 +10875,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://www.nature.com/ngeo/journal/vaop/ncurrent/full/ngeo2796.html"
           },
           {
             "value": {
@@ -13754,7 +13754,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0153220"
           },
           {
             "value": {
@@ -16634,9 +16634,9 @@
           },
           {
             "value": {
-              "start": 4158,
-              "end": 4282,
-              "text": "nd distillable entanglement of 10 single photons,\" say the researchers in their paper, published on pre-print website arXiv.",
+              "start": 4289,
+              "end": 4451,
+              "text": "It's important to note that the study has been published online prior to being peer-reviewed for a journal, so the record will need to be independently confirmed.",
               "labels": [
                 "url1"
               ]
@@ -16645,7 +16645,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": "http://arxiv.org/abs/1605.08547"
+            "paper_link": "https://arxiv.org/abs/1605.08547"
           },
           {
             "value": {
@@ -20643,21 +20643,6 @@
           },
           {
             "value": {
-              "start": 4721,
-              "end": 4838,
-              "text": " The next step is for the team to have the results peer-reviewed and published in a journal once they have more data.",
-              "labels": [
-                "url1"
-              ]
-            },
-            "id": "pre009",
-            "from_name": "label",
-            "to_name": "text",
-            "type": "labels",
-            "paper_link": null
-          },
-          {
-            "value": {
               "start": 4918,
               "end": 4997,
               "text": "width=\"700″ height=\"414″ allowfullscreen=\"allowfullscreen\" seamless=\"seamless\">",
@@ -20669,18 +20654,6 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels"
-          },
-          {
-            "from_id": "pre001",
-            "to_id": "pre009",
-            "type": "relation",
-            "direction": "right"
-          },
-          {
-            "from_id": "pre005",
-            "to_id": "pre009",
-            "type": "relation",
-            "direction": "right"
           }
         ],
         "was_cancelled": false,
@@ -21120,20 +21093,6 @@
               ]
             },
             "id": "pre003",
-            "from_name": "label",
-            "to_name": "text",
-            "type": "labels"
-          },
-          {
-            "value": {
-              "start": 673,
-              "end": 917,
-              "text": "Carbon-14 dating had already told us the most ancient water lied in the deep North Pacific. But until now we had struggled to understand why the very oldest waters huddle around the depth of 2 kilometres.\"(Fabien Roquet and Casimir de Lavergne)",
-              "labels": [
-                "img"
-              ]
-            },
-            "id": "pre004",
             "from_name": "label",
             "to_name": "text",
             "type": "labels"
@@ -21857,7 +21816,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2017-11/nasa-antarctica.jpg"
           },
           {
             "value": {
@@ -21886,7 +21846,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://dx.doi.org/10.1002/2017JB014423"
           },
           {
             "value": {
@@ -21914,7 +21874,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2017-11/antarctica-ice-sheet.jpg"
           },
           {
             "value": {
@@ -21942,7 +21903,8 @@
             "id": "pre009",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2017-11/antarctica-under-ice.jpg"
           },
           {
             "value": {
@@ -21970,7 +21932,8 @@
             "id": "pre011",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2017-11/antarctica-seismic-anomoly-full.jpg"
           },
           {
             "value": {
@@ -22269,7 +22232,8 @@
             "id": "r_9uhZVyDN",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2017-07/2017-03/uni-of-georgia-plastics-body-text.jpg"
           },
           {
             "from_id": "pre001",
@@ -24803,7 +24767,8 @@
             "id": "7ZPW5ifdst",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://cdn.theconversation.com/files/181765/width754/file-20170811-1225-geo7fi.jpg"
           },
           {
             "from_id": "pre001",
@@ -25993,7 +25958,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://img.washingtonpost.com/news/speaking-of-science/wp-content/uploads/sites/36/2017/09/Screen-Shot-2017-09-27-at-10.22.36-AM.jpg&w=1484"
           },
           {
             "value": {
@@ -30428,9 +30394,9 @@
           },
           {
             "value": {
-              "start": 3810,
-              "end": 3988,
-              "text": "this evidence, we are already studying the in vivo application, and preliminary results appear to be quite promising also in terms of recovery of the lost neurological functions.",
+              "start": 3989,
+              "end": 4071,
+              "text": "The study has been reported in Nanomedicine: Nanotechnology, Biology and Medicine.",
               "labels": [
                 "url1"
               ]
@@ -30439,7 +30405,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://www.nanomedjournal.com/article/S1549-9634(17)30082-5/fulltext"
           },
           {
             "from_id": "pre001",
@@ -30868,7 +30834,8 @@
             "id": "x6LUHO76ts",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2017-02/23487665739-drone-2.jpg"
           },
           {
             "from_id": "pre001",
@@ -31991,7 +31958,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2018-05/ukok-plateau-siberia.jpg"
           },
           {
             "value": {
@@ -32661,7 +32629,8 @@
             "id": "Aali9Qmuo2",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2018-12/926-tehran-sinking-1.jpg"
           },
           {
             "from_id": "pre001",
@@ -33071,7 +33040,8 @@
             "id": "W8qgDzi57h",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2018-03/01-sahara-02.jpg"
           },
           {
             "from_id": "pre001",
@@ -33503,7 +33473,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2018-08/lymph-node-spf-2.jpg"
           },
           {
             "value": {
@@ -34900,7 +34871,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2018-11/island-tribes-kill-missionary-bi-1.jpg"
           },
           {
             "value": {
@@ -34914,7 +34886,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2018-11/island-tribes-kill-missionary-bi-2.jpg"
           },
           {
             "value": {
@@ -34956,7 +34929,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2018-11/island-tribes-kill-missionary-bi-3.jpg"
           },
           {
             "value": {
@@ -36269,21 +36243,6 @@
           },
           {
             "value": {
-              "start": 2281,
-              "end": 2368,
-              "text": "The published results of the full forensic analysis won't be available until next year.",
-              "labels": [
-                "url1"
-              ]
-            },
-            "id": "pre004",
-            "from_name": "label",
-            "to_name": "text",
-            "type": "labels",
-            "paper_link": null
-          },
-          {
-            "value": {
               "start": 2369,
               "end": 4223,
               "text": "But a preliminary report concludes signs of violence seem to be present after all.\n\n\n\"We have been able to verify three clear injuries to the bones,\" says deputy director of the Institute of Legal Medicine at Saarland University, Frank Ramsthaler.\n\n\n\"There were likely more injuries, but all three of those we confirmed would have been lethal. The murder weapon may have been a dagger, the blade of which would have to have been at least 15 centimetres (just under 6 inches) long.\"\n\n\nIf true, this would make the tragic end of this anonymous prince the oldest example of a political assassination.\n\n\nThe position of each mark hints at a story that rivals that of a Shakespearean tragedy, of deep wounds that score the spine from within and split the shoulder blade.\n\n\nThe victim could have been standing against the wall, stabbed through the stomach, and down from above, severing arteries and puncturing a lung.\n\n\n\"That's also where Roman gladiators would set their death blow,\" says Meller, suggesting the attack has all the hallmarks of an experienced warrior.\n\n\nWe may never know the full story of the prince's end, or learn about the child in his lap.\n\n\nIt's possible the man was murdered by one or more trusted colleagues, people who could get close enough to deliver a series of fatal strikes.\n\n\nThe start of the Bronze Age in Europe marked a dramatic shift in culture, progressing from the egalitarian Neolithic social structures towards hierarchies marked by the production and possession of expensive goods and materials.\n\n\nGermany's Únětice society was no different, representing a shift in conflict, from battles fought by warrior heroes to wars fought under the rank and file of professionals governed by elites.The princely figure found by Klopfleisch more than a century ago now adds even more colour to this fascinating period of history.",
@@ -36323,18 +36282,6 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels"
-          },
-          {
-            "from_id": "pre001",
-            "to_id": "pre004",
-            "type": "relation",
-            "direction": "right"
-          },
-          {
-            "from_id": "pre005",
-            "to_id": "pre004",
-            "type": "relation",
-            "direction": "right"
           }
         ],
         "was_cancelled": false,
@@ -36613,7 +36560,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2018-01/261-ocean-virus-unknown-family-1.jpg"
           },
           {
             "value": {
@@ -37191,7 +37139,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2018-10/SiberianVsSumatranTigerSubspecies.jpg"
           },
           {
             "value": {
@@ -37662,7 +37611,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2018-03/rariphotic-fish.jpg"
           },
           {
             "value": {
@@ -37881,7 +37831,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2018-11/volcanic-glass-december-2016.jpg"
           },
           {
             "value": {
@@ -39396,20 +39347,6 @@
           },
           {
             "value": {
-              "start": 679,
-              "end": 834,
-              "text": "Our group has a mission to take the 3D displays of science fiction and make them real. We have created a display that can do that.\"(Smalley et al., Nature)",
-              "labels": [
-                "img"
-              ]
-            },
-            "id": "pre003",
-            "from_name": "label",
-            "to_name": "text",
-            "type": "labels"
-          },
-          {
-            "value": {
               "start": 834,
               "end": 1469,
               "text": "It's not holograms, though. The kinds of three-dimensional images you can walk around and view from different angles - such as Tony Stark's interactive projections in Iron Man, or the 3D mapping technology in Prometheus - are called volumetric images.\n\n\nOur current hologram technology may appear to be 3D, but it all happens on a 2D surface, and can't be viewed in the same way.\n\n\n\"This is doing something that a hologram can never do - giving you an all-round view, a Princess Leia-style display - because it's not a hologram,\" University of Glasgow optical physicist Miles Padgett, who was not involved in the research, told Nature.",
@@ -39460,20 +39397,6 @@
               ]
             },
             "id": "pre007",
-            "from_name": "label",
-            "to_name": "text",
-            "type": "labels"
-          },
-          {
-            "value": {
-              "start": 2360,
-              "end": 2457,
-              "text": "You're actually printing an object in space with these little particles.\"(Smalley et al., Nature)",
-              "labels": [
-                "img"
-              ]
-            },
-            "id": "pre008",
             "from_name": "label",
             "to_name": "text",
             "type": "labels"
@@ -40521,9 +40444,9 @@
           },
           {
             "value": {
-              "start": 1258,
-              "end": 1408,
-              "text": "In fact, the very journal that this study was published in, Nature, is owned by Macmillan Publishers, which has a median gender pay gap of 13 percent.",
+              "start": 3253,
+              "end": 3287,
+              "text": "The study was published in Nature.",
               "labels": [
                 "url1"
               ]
@@ -40532,7 +40455,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://www.nature.com/articles/d41586-018-04309-8"
           },
           {
             "value": {
@@ -41060,7 +40983,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2018-04/icarus-magnified.jpg"
           },
           {
             "value": {
@@ -42059,9 +41983,9 @@
           },
           {
             "value": {
-              "start": 4216,
-              "end": 4415,
-              "text": "cording to computer simulations that include Planet X's size and orbit as per a paper published by Caltech's Mike Brown and Konstantin Batygin in 2016, could feasibly be shepherded by a giant planet.",
+              "start": 4751,
+              "end": 4897,
+              "text": "The team's paper has been submitted to The Astronomical Journal, where it awaits  peer review. You can read it in full on preprint resource arXiv.",
               "labels": [
                 "url1"
               ]
@@ -42070,7 +41994,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://arxiv.org/abs/1810.00013"
           },
           {
             "value": {
@@ -43386,7 +43310,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2018-06/wc-russia-2.jpg"
           },
           {
             "value": {
@@ -44412,7 +44337,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-10/populations_threatened_by_water_nature_2019.jpg"
           },
           {
             "value": {
@@ -44555,7 +44481,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-01/file-20190129-39344-xlctan1.jpg"
           },
           {
             "value": {
@@ -44597,7 +44524,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-01/file-20190118-100261-g0eace1.jpg"
           },
           {
             "value": {
@@ -44639,7 +44567,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-02/file-20190118-100285-zi74m01.jpg"
           },
           {
             "value": {
@@ -44681,7 +44610,8 @@
             "id": "pre011",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-02/file-20190118-100282-djqhfi1.jpg"
           },
           {
             "value": {
@@ -44723,7 +44653,8 @@
             "id": "pre014",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-02/file-20190118-100261-4opd7y1.jpg"
           },
           {
             "value": {
@@ -45579,7 +45510,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-10/5dae079ccc4a0a3de4583983-12001.jpg"
           },
           {
             "value": {
@@ -45692,7 +45624,8 @@
             "id": "pre012",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-10/5dae091ccc4a0a3fe4190272-12001.jpg"
           },
           {
             "value": {
@@ -46730,7 +46663,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-05/file-20190516-69209-bheyt91.jpg"
           },
           {
             "value": {
@@ -47919,7 +47853,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-01/917-holocaust-operation-reinhard-1.png"
           },
           {
             "value": {
@@ -48003,7 +47938,8 @@
             "id": "pre009",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-01/917-holocaust-operation-reinhard-2.png"
           },
           {
             "value": {
@@ -49365,7 +49301,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-02/frog_in_slug_predicament.jpg"
           },
           {
             "value": {
@@ -49699,7 +49636,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-04/HomoluzonensisToeBone.jpg"
           },
           {
             "value": {
@@ -50446,7 +50384,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-10/file-20191004-118222-1cp5a9g1.png"
           },
           {
             "value": {
@@ -50474,7 +50413,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-10/file-20191004-118213-15ynolq1.jpeg"
           },
           {
             "value": {
@@ -51143,7 +51083,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-09/011-sea-urchin-3.jpg"
           },
           {
             "value": {
@@ -51633,7 +51574,8 @@
             "id": "pre009",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-02/BuruliUlcerInflammedPussyEwwness.jpg"
           },
           {
             "value": {
@@ -51759,7 +51701,8 @@
             "id": "pre018",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-02/WHOBuruliUlcerDistribution.jpg"
           },
           {
             "value": {
@@ -52914,7 +52857,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-04/gif11.gif"
           },
           {
             "value": {
@@ -52970,7 +52914,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-04/gif21.gif"
           },
           {
             "value": {
@@ -53040,7 +52985,8 @@
             "id": "pre013",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-04/file-20190424-19283-h0c4a51.jpg"
           },
           {
             "value": {
@@ -53468,7 +53414,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-01/great_wave_in_the_lab.jpg"
           },
           {
             "value": {
@@ -54101,7 +54048,8 @@
             "id": "RRvkglQb3v",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-06/light_sabre_plasma_body.jpg"
           },
           {
             "from_id": "pre001",
@@ -54411,7 +54359,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://www.nature.com/articles/s41598-019-40742-z"
           },
           {
             "value": {
@@ -55170,21 +55118,6 @@
           },
           {
             "value": {
-              "start": 4516,
-              "end": 4640,
-              "text": "The public's entitled to know what criteria and what standards are applied when research is published using their tax money.",
-              "labels": [
-                "url1"
-              ]
-            },
-            "id": "pre018",
-            "from_name": "label",
-            "to_name": "text",
-            "type": "labels",
-            "paper_link": "https://www.ocio.usda.gov/sites/default/files/docs/2012/Final%20-%20DR%201074-001%20Scientific%20Integrity.htm"
-          },
-          {
-            "value": {
               "start": 4640,
               "end": 6534,
               "text": "\"\n\n\nThe disclaimer was described as the \"result of a high-level compromise\" in internal correspondence between USDA employees that was obtained by The Washington Post.\n\n\nThis compromise preserved \"our ability to publish scientific research without having to get it officially reviewed as representing USDA policy. This is only an interim policy. [Agriculture Department Secretary Sonny Perdue] has asked for a new guideline to be issued in the fall,\" a USDA employee wrote.\n\n\nA new guideline was not issued in the fall.\n\n\n\"The disclaimer policy is under development and will be released when it is finalized,\" Trenkle said in the statement. \"If any changes impact the scientific integrity policy, we would incorporate them into the next revision of the departmental regulation.\"\n\n\nThe memo includes other unusual guidance. It requires the disclaimer, in font as large as that of the scientists' names, to be displayed in presentations at scientific conferences. It bans scientists from including \"personal view\" statements, language that federal employees have often used to distinguish research articles they author from policy documents issued by the agency.\n\n\nSuch a statement might read, in part: \"opinions expressed in this article are the author's own,\" as suggested by the National Institutes of Health.\n\n\n\"Lack of guidance on departmental usage of disclaimers was identified during a review of publication policies,\" Trenkle said in the statement. In particular, Trenkle said, USDA officials expressed ethics concerns about personal view statements.\n\n\nOffutt disputed the idea that federal scientists would raise ethical conflicts by publishing their research results.\n\n\n\"It's not obvious to me how ethical concerns could arise if the peer-reviewed standards for quality have been met,\" she said.\n\n\n2019 © The Washington PostThis article was originally published by The Washington Post.",
@@ -55224,24 +55157,6 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels"
-          },
-          {
-            "from_id": "pre001",
-            "to_id": "pre018",
-            "type": "relation",
-            "direction": "right"
-          },
-          {
-            "from_id": "pre015",
-            "to_id": "pre018",
-            "type": "relation",
-            "direction": "right"
-          },
-          {
-            "from_id": "pre019",
-            "to_id": "pre018",
-            "type": "relation",
-            "direction": "right"
           }
         ],
         "was_cancelled": false,
@@ -55922,7 +55837,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://arxiv.org/abs/1810.11563"
           },
           {
             "value": {
@@ -57359,7 +57274,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-03/Expose-R2-in-space.jpg"
           },
           {
             "value": {
@@ -57562,20 +57478,6 @@
               ]
             },
             "id": "pre002",
-            "from_name": "label",
-            "to_name": "text",
-            "type": "labels"
-          },
-          {
-            "value": {
-              "start": 993,
-              "end": 1197,
-              "text": "Such ability has practical applications for telepresence, including videoconferencing and multi-player games, as well as the special effects industry,\" write the researchers in their paper.(Egor Zakharov)",
-              "labels": [
-                "img"
-              ]
-            },
-            "id": "pre003",
             "from_name": "label",
             "to_name": "text",
             "type": "labels"
@@ -57911,7 +57813,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-04/015-snowfall-electricity-nanogenerator-1.jpg"
           },
           {
             "value": {
@@ -58269,7 +58172,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-07/solar_tech_schematic_nature_figure_one.jpg"
           },
           {
             "value": {
@@ -58404,7 +58308,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-01/light-corners-2.jpg"
           },
           {
             "value": {
@@ -58432,7 +58337,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-01/light-corners-3.jpg"
           },
           {
             "value": {
@@ -60331,20 +60237,6 @@
           },
           {
             "value": {
-              "start": 1064,
-              "end": 1170,
-              "text": "This suggests these species have increased in abundance following the evacuation of people,\" he adds.(UGA)",
-              "labels": [
-                "img"
-              ]
-            },
-            "id": "pre003",
-            "from_name": "label",
-            "to_name": "text",
-            "type": "labels"
-          },
-          {
-            "value": {
               "start": 1170,
               "end": 1620,
               "text": "The study focused on three areas around the Fukushima nuclear plant: one with the highest level of contamination and no human access, one with intermediate contamination and limited human access, and one with \"background\" radiation and open human access.\n\n\nPlacing 120 cameras around these spots, the authors sat back and waited. In areas where humans had been evacuated, they found no evidence that radiation had impacted mammal or bird communities.",
@@ -61779,7 +61671,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-12/ImmuneCellsTunnelingThroughTissue.gif"
           },
           {
             "value": {
@@ -62528,7 +62421,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-12/processed/word_and_letter_jumbles_nature_study.jpg"
           },
           {
             "value": {
@@ -62868,7 +62762,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-01/5dfa7edf71a5ca3d05758425-1200.jpg"
           },
           {
             "value": {
@@ -62938,7 +62833,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-01/5d25fedda17d6c35101c1d82-1200.jpg"
           },
           {
             "value": {
@@ -63822,7 +63718,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-07/havlik1hr_custom-27cfa79871ccfbae55d6b5fd6959e89cf10b8197-s1500-c851.jpg"
           },
           {
             "value": {
@@ -64224,7 +64121,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-05/sediment_layers_with_bones_sloth_tar_pit.jpg"
           },
           {
             "value": {
@@ -64252,7 +64150,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-05/digested-plants.jpg"
           },
           {
             "value": {
@@ -66202,9 +66101,9 @@
           },
           {
             "value": {
-              "start": 3288,
-              "end": 3394,
-              "text": "ers behind the applications found at least one manuscript described a completed study yet to be published.",
+              "start": 4655,
+              "end": 4703,
+              "text": "This research was published in BMJ Open Science.",
               "labels": [
                 "url1"
               ]
@@ -66213,7 +66112,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://openscience.bmj.com/content/4/1/e100051"
           },
           {
             "value": {
@@ -66783,7 +66682,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-06/soap-bubble.jpg"
           },
           {
             "value": {
@@ -67727,7 +67627,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-09/file-20200828-15-6qzm8o1.png"
           },
           {
             "value": {
@@ -67755,7 +67656,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-09/file-20200828-15-6qzm8o1.png"
           },
           {
             "value": {
@@ -67811,7 +67713,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-09/file-20200828-22-1nqwwdz1.png"
           },
           {
             "value": {
@@ -67933,7 +67836,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-12/010-meteorite-crystals-x.jpg"
           },
           {
             "value": {
@@ -67989,7 +67893,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-12/010-meteorite-crystals.jpg"
           },
           {
             "value": {
@@ -68158,7 +68063,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-03/dmhalo.jpg"
           },
           {
             "value": {
@@ -68607,7 +68513,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-03/precession-ani.gif"
           },
           {
             "value": {
@@ -69192,7 +69099,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-10/io-true.jpg"
           },
           {
             "value": {
@@ -70019,20 +69927,6 @@
           },
           {
             "value": {
-              "start": 1385,
-              "end": 1597,
-              "text": "This result is significantly higher than the previous reported results and points to the potential applicability of harvesting electrical power at night,\" the authors write.(Lingling et al., Optics Express, 2020)",
-              "labels": [
-                "img"
-              ]
-            },
-            "id": "pre003",
-            "from_name": "label",
-            "to_name": "text",
-            "type": "labels"
-          },
-          {
-            "value": {
               "start": 1597,
               "end": 2964,
               "text": "The concept is based on existing technology that combines and optimises radiative cooling with a thermoelectric power generator - one that takes up less than 1 percent of the whole device's footprint, which is a good sign for scalability, as the thermoelectric power generator is the most expensive part of the system.\n\n\nUsing computer models based on real-life parameters, the authors put their optimised simulation  to the test. Placed on a rooftop, they claim the size of their cell creates the best balance between heat loss and thermoelectric conversion. \n\n\n\"We are working to develop high-performance, sustainable lighting generation that can provide everyone - including those in developing and rural areas - access to reliable and sustainable low cost lighting energy sources,\" says electrical engineer Lingling Fan from Stanford University.\n\n\n\"A modular energy source could also power off-grid sensors used in a variety of applications and be used to convert waste heat from automobiles into usable power.\"\n\n\nOf course, those practical applications are yet to be realised. The authors admit that while their demonstration of nighttime electrical power generation is \"remarkable\", it's still not enough to fulfil many of the desires mentioned above; still, a technology that doesn't rely on the burning of fossil fuels for our energy needs is worth exploring.",
@@ -70182,20 +70076,6 @@
           },
           {
             "value": {
-              "start": 691,
-              "end": 921,
-              "text": "Our investigations show that our idea actually rivals the absorption enhancement of more sophisticated designs – while also absorbing more light deep in the plane and less light near the surface structure itself.\"(Dr Davide Zecca)",
-              "labels": [
-                "img"
-              ]
-            },
-            "id": "pre003",
-            "from_name": "label",
-            "to_name": "text",
-            "type": "labels"
-          },
-          {
-            "value": {
               "start": 921,
               "end": 4557,
               "text": "Up until now, comparable attempts using simple grating designs had only produced marginal gains in sunlight absorption, the team says.\n\n\nThis has led to more theoretically complicated structural tweaks, not to mention all kinds of alternative solar-based designs, including anti-solar panels, light-harvesting algae, and transparent solar cells.\n\n\nWhile every single discovery is its own legitimate advancement towards a world less (and ultimately not) reliant on fossil fuels, Schuster and team say even very simple tweaks to existing solar cell technology could significantly increase our ability to reap power from the Sun.\n\n\nInstead of looking at new structural designs based on natural textures or computational algorithms, the researchers instead focused on identifying what core theoretical considerations would enable an optimised pattern for the scattering and diffraction of sunlight.\n\n\nTheir goal was to make a solar cell absorb more energy by trapping more sunlight, while reflecting less away from itself.\n\n\nTheir modelling suggests that grating lines, arranged in simple periodic, quasi-random structure optimise the performance of a \"photonic domain\": the region within a photonic structure in which a basic diffractive element is periodically arranged in a one-dimensional fashion.\n\n\nIn an experiment, the team simulated the performance of a checkerboard-patterned photonic domain, made from a crystalline silicon slab just 1 micrometre thick (several times thinner than a strand of spider web silk), and compared it against other kinds of solar cell designs including a plain planar cell, vertical grating lines, crossed lines, and others.(Li et al., Optica, 2020)The results suggested the checkerboard with randomised rotations of its repeating units generates more current than any of the competing cells, and generates about 125 percent as much as a conventional solar cell without a grating line design.\n\n\nIn addition, because of its inherent simplicity, the team says the checkerboard design could be easier to manufacture on an industrial scale, and also more robust than other more complex nano-structured solar cell patterns.\n\n\n\"Our design rule meets all relevant aspects of light-trapping for solar cells, clearing the way for simple, practical, and yet outstanding diffractive structures, with a potential impact beyond photonic applications,\" Schuster says.\n\n\n\"This design offers potential to further integrate solar cells into thinner, flexible materials and therefore create more opportunity to use solar power in more products.\"\n\n\nThe researchers acknowledge that their modelled results might deliver somewhat less impressively in the real world, once fabrication measures are put in place, depending on certain materials used to manufacture and encapsulate the cells. Changing the etching depth or size of the slabs would also have an effect.\n\n\nStill, the team says the design principles they've pointed to here could lead to positive impacts in solar cell designs, and also in related areas that also depend on disruptive physical functions akin to light diffraction, such as acoustic noise shields, wind break panels, anti-skid surfaces, and more.\n\n\nFurther, by manufacturing such thin solar cells with a checkerboard design, the cost-effectiveness of resources used for cell fabrication could be 10-fold, the team thinks.\n\n\n\"In principle, we would deploy 10 times more solar power with the same amount of absorber material,\" Schuster says.\n\n\n\"Ten times thinner solar cells could enable a rapid expansion of photovoltaics, increase solar electricity production, and greatly reduce our carbon footprint.",
@@ -70277,7 +70157,8 @@
             "id": "XT8A-q2o1y",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-10/getImage_1.jpeg"
           },
           {
             "from_id": "pre001",
@@ -70425,7 +70306,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-08/fluoro-comparison.jpg"
           },
           {
             "value": {
@@ -70853,7 +70735,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-01/mundi-3.jpg"
           },
           {
             "value": {
@@ -70966,7 +70849,8 @@
             "id": "BdQXF5XNhL",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-01/mundi-2.jpg"
           },
           {
             "value": {
@@ -71167,7 +71051,8 @@
             "id": "m7sPcrrK8G",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-02/graphical_abstract_human_skin_yarn.jpg"
           },
           {
             "value": {
@@ -71893,7 +71778,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-03/file-20210318-23-1c3ob751.jpg"
           },
           {
             "value": {
@@ -72228,7 +72114,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-04/file-20210408-13-11y0nal.png"
           },
           {
             "value": {
@@ -73608,7 +73495,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": "https://www.ucsf.edu/news/2021/04/420281/want-be-robust-40-plus-meeting-minimum-exercise-guidelines-wont-cut-it"
+            "paper_link": "https://doi.org/10.1016/j.amepre.2020.12.018"
           },
           {
             "value": {
@@ -75271,7 +75158,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-01/Bystanders_to_movement-700px.png"
           },
           {
             "value": {
@@ -75476,7 +75364,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-05/Fig2_JS_21_CoxalG_web.jpg"
           },
           {
             "value": {
@@ -75611,7 +75500,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-09/file-20210907-14-1ur39u8.jpg"
           },
           {
             "value": {
@@ -76018,7 +75908,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-01/money-1.jpg"
           },
           {
             "value": {
@@ -76060,7 +75951,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-01/money-2.jpg"
           },
           {
             "value": {
@@ -76233,9 +76125,9 @@
           },
           {
             "value": {
-              "start": 2171,
-              "end": 2325,
-              "text": " so fundamental to human existence likely leaves its trace on languages and our study shows that this goes far beyond simple sentences of reported speech.",
+              "start": 3381,
+              "end": 3443,
+              "text": "The research has been published in Frontiers in Communication.",
               "labels": [
                 "url1"
               ]
@@ -76244,7 +76136,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://www.frontiersin.org/articles/10.3389/fcomm.2021.624486/full"
           },
           {
             "value": {
@@ -76824,7 +76716,8 @@
             "id": "XaUVse9lwk",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-03/grl62064-fig-0001-m.jpg"
           },
           {
             "value": {
@@ -77306,7 +77199,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-05/butts.jpg"
           },
           {
             "value": {
@@ -77334,7 +77228,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-05/worm-face.jpg"
           },
           {
             "value": {
@@ -77490,7 +77385,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://doi.org/10.1101/2021.10.21.465334"
           },
           {
             "value": {
@@ -78505,8 +78400,8 @@
           {
             "value": {
               "start": 4952,
-              "end": 4997,
-              "text": "Their work appears in a paper published Sept.",
+              "end": 5032,
+              "text": "Their work appears in a paper published Sept. 24 to the preprint database arXiv.",
               "labels": [
                 "url1"
               ]
@@ -79232,7 +79127,8 @@
             "id": "U16AbgPYOm",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-01/010-polarons.jpg"
           },
           {
             "value": {
@@ -80419,7 +80315,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-04/opo1405b.jpg"
           },
           {
             "value": {
@@ -80745,7 +80642,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2018-05/heic0414a1.jpg"
           },
           {
             "value": {
@@ -81056,7 +80954,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-02/image_2.png"
           },
           {
             "value": {
@@ -81191,7 +81090,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-09/lensing.jpg"
           },
           {
             "value": {
@@ -81219,7 +81119,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-09/molten-dupes.jpg"
           },
           {
             "value": {
@@ -81770,20 +81671,6 @@
               ]
             },
             "id": "pre006",
-            "from_name": "label",
-            "to_name": "text",
-            "type": "labels"
-          },
-          {
-            "value": {
-              "start": 2181,
-              "end": 2348,
-              "text": "This form of perpetuation, previously unseen in any organism, arises spontaneously over days rather than evolving over millennia.\"(Sam Kriegman and Douglas Blackiston)",
-              "labels": [
-                "img"
-              ]
-            },
-            "id": "pre007",
             "from_name": "label",
             "to_name": "text",
             "type": "labels"
@@ -82376,7 +82263,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-04/Xiulin-Ruan.jpg"
           },
           {
             "value": {
@@ -83330,7 +83218,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022/09/GlobalMapOfTippingPointImpacts-642x645.jpg"
           },
           {
             "value": {
@@ -83414,7 +83303,8 @@
             "id": "pre011",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022/09/MapShowingGlobalClimateTippingElements-642x425.jpg"
           },
           {
             "value": {
@@ -83785,7 +83675,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022/11/LakesMap.jpg"
           },
           {
             "value": {
@@ -84427,7 +84318,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022/12/HydrogenIonizedWaterExperimentalSetup.jpg"
           },
           {
             "value": {
@@ -86317,20 +86209,6 @@
           },
           {
             "value": {
-              "start": 2151,
-              "end": 2411,
-              "text": "The sheer number of Bronze Age tombs built around them suggests that populations had already begun to settle more permanently in these favorable locations at this time.\"\n\n\nBelow is an example at the al Ha'it Oasis.(AAKSAU/AAKSAK and Royal Commission for AlUla)",
-              "labels": [
-                "img"
-              ]
-            },
-            "id": "pre004",
-            "from_name": "label",
-            "to_name": "text",
-            "type": "labels"
-          },
-          {
-            "value": {
               "start": 2411,
               "end": 3031,
               "text": "When examining individual oases closer, researchers identified a web of smaller pathways radiating outwards. They suspect these were probably used to move herds of animals in seasons when rainfall was higher.\n\n\nDuring drought, however, the longer-range roads were probably more useful. By bouncing from one oasis or desert spring to another, ancient Bedouins could traverse much larger areas in search for better lands and climates.\n\n\n\"Indeed, by following only the networks of identified funerary avenues, it would be possible to traverse some 530 kilometers,\" the authors write.\n\n\nAll thanks to the generations before.",
@@ -86476,7 +86354,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022-04/world_map_food_insecurity.jpg"
           },
           {
             "value": {
@@ -87512,7 +87391,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022-02/GraphShowingRatingsOfFaceRecognitionEmotionAgeAndGender.JPG"
           },
           {
             "value": {
@@ -87568,7 +87448,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022-02/face-pareidolia.jpg"
           },
           {
             "value": {
@@ -87887,7 +87768,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022-01/DolphinClitorisReconstruction.jpg"
           },
           {
             "value": {
@@ -88207,7 +88089,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022-04/Low-Res_Two_Philoponella_prominens_spiders_mating_CREDIT_Shichang_Zhang_2.png.png"
           },
           {
             "value": {
@@ -88826,7 +88709,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022/12/SkinBiopsyDetectingDemodexMites.jpg"
           },
           {
             "value": {
@@ -88882,7 +88766,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022/12/CloseUpOfDemodexBrevis.jpg"
           },
           {
             "value": {
@@ -89046,7 +88931,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022/10/eAbSefhLjBkHjHhXpRLxEm-1200-80-642x361.jpeg"
           },
           {
             "value": {
@@ -89102,7 +88988,8 @@
             "id": "pre010",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022/10/fxKGXeMaS4U6eF4YLHdgfn-1200-80-642x361.jpeg"
           },
           {
             "value": {
@@ -89489,7 +89376,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022/10/AlhambraGoldTurningPurple-642x233.jpg"
           },
           {
             "value": {
@@ -89796,7 +89684,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": "https://go.redirectingat.com/?id=92X1590019&xcust=livescience_au_1053625752107614000&xs=1&url=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41567-021-01485-9&sref=https%3A%2F%2Fwww.livescience.com%2Fburning-hydrogen-plasma-record-breaking-fusion-experiment"
+            "paper_link": "https://www.nature.com/articles/s41567-021-01485-9"
           },
           {
             "value": {
@@ -90197,7 +90085,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022-05/quantum_chip_hybrid_device.jpg"
           },
           {
             "value": {
@@ -90571,7 +90460,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022/11/file-20221102-22-tzzezi1-642x268.jpg"
           },
           {
             "value": {
@@ -92532,7 +92422,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2020-12/jupiterqqo_previewimage.jpg"
           },
           {
             "value": {
@@ -92696,7 +92587,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022/08/radioimage-642x382.jpeg"
           },
           {
             "value": {
@@ -93624,7 +93516,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022/09/ionic-circuit-642x217.jpg"
           },
           {
             "value": {
@@ -94020,7 +93913,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2022/11/Light-BasedPacemaker-642x255.jpg"
           },
           {
             "value": {
@@ -95337,7 +95231,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/08/GlobalMonthlyMeanCH4.jpg"
           },
           {
             "value": {
@@ -95616,7 +95511,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/07/Antarctic_dailyseaice_1979-27Jun-642x321.png"
           },
           {
             "value": {
@@ -95836,7 +95732,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/05/DiagramOfGlacierAnatomyAndVariousDynamics-642x392.png"
           },
           {
             "value": {
@@ -96184,7 +96081,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/09/SaharaGreening.jpg"
           },
           {
             "value": {
@@ -96460,7 +96358,8 @@
             "id": "pre010",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/07/ComparisonsOfIceCoreSamples.jpg"
           },
           {
             "value": {
@@ -97232,7 +97131,8 @@
             "id": "pre012",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/02/Cracks-in-Thwaites-Glacier-in-2020-Icefin-ITGC-Schmidt-642x482.jpeg"
           },
           {
             "value": {
@@ -97260,7 +97160,8 @@
             "id": "pre014",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/02/1013_schmidt1-642x361.jpeg"
           },
           {
             "value": {
@@ -98026,7 +97927,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/02/BrainScansOfStrokeSurvivorsShowingDamageinRightHemisphere.jpg"
           },
           {
             "value": {
@@ -98265,7 +98167,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/06/te_gull-lab-courtesy-of-sue-vaughan-wellcome-images_cropped-642x480.jpg"
           },
           {
             "value": {
@@ -98293,7 +98196,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/06/Trypanosoma-brucei-rhodesiense-brain-oil.jpg"
           },
           {
             "value": {
@@ -99415,9 +99319,9 @@
           },
           {
             "value": {
-              "start": 678,
-              "end": 799,
-              "text": "ed University of Oxford clinical psychologist Jane Gregory, who co-authored the study, which was published in March 2023.",
+              "start": 3718,
+              "end": 3758,
+              "text": "This research was published in PLOS ONE.",
               "labels": [
                 "url1"
               ]
@@ -99426,7 +99330,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": "https://www.scimex.org/newsfeed/a-hatred-of-specific-everyday-sounds-may-be-more-common-than-we-think"
+            "paper_link": "https://doi.org/10.1371/journal.pone.0282777"
           },
           {
             "value": {
@@ -99574,7 +99478,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/01/MayaScans.jpg"
           },
           {
             "value": {
@@ -99751,7 +99656,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/03/mustatil-features-642x1138.jpg"
           },
           {
             "value": {
@@ -99779,7 +99685,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/03/mustatil-layout-642x553.jpg"
           },
           {
             "value": {
@@ -99821,7 +99728,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/03/betyls-642x482.jpg"
           },
           {
             "value": {
@@ -99849,7 +99757,8 @@
             "id": "pre009",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/03/mustatil-human-remains-642x856.jpg"
           },
           {
             "value": {
@@ -100527,7 +100436,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/08/glowing-frogs.jpg"
           },
           {
             "value": {
@@ -100555,7 +100465,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/08/boana-lanciformis.jpg"
           },
           {
             "value": {
@@ -100747,7 +100658,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/02/AsthenosphereLayers-642x252.png"
           },
           {
             "value": {
@@ -100902,7 +100814,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/06/BoxerWithStrandOfGrassProtrudingFromItsGiantDoggyGrin-642x963.jpg"
           },
           {
             "value": {
@@ -101045,7 +100958,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/02/ThreeNewlyDiscoveredSpiderSpeciesWithReducedOrMissionEyes-642x1005.jpg"
           },
           {
             "value": {
@@ -101222,7 +101136,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/07/Pseudonitzschia.jpg"
           },
           {
             "value": {
@@ -101250,7 +101165,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/07/Deceased-dolphin-.jpg"
           },
           {
             "value": {
@@ -101591,7 +101507,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/01/bahamas_oli_2015094-642x642.jpg"
           },
           {
             "value": {
@@ -101768,7 +101685,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/07/ScientistMeasuringPlantElectrophysiologyInVenusFlyTrap-642x427.jpg"
           },
           {
             "value": {
@@ -101796,7 +101714,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/07/TwoResearchersWithVenusFlyTrap.jpg"
           },
           {
             "value": {
@@ -101993,7 +101912,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/554057/original/file-20231016-29-wgf89q.jpg?ixlib=rb-1.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -102664,7 +102584,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/06/NewCompounds.jpg"
           },
           {
             "value": {
@@ -103189,7 +103110,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/04/coronal-loops-lab-642x261.jpg"
           },
           {
             "value": {
@@ -103245,7 +103167,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/04/coronal-loops-sun-lab-642x352.jpg"
           },
           {
             "value": {
@@ -103386,7 +103309,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/07/PhotonicExperiment.jpg"
           },
           {
             "value": {
@@ -103793,7 +103717,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/01/daily_page_views_wiki_dahmer_cleopatra.jpg"
           },
           {
             "value": {
@@ -103849,7 +103774,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/01/GoogleAssistantCommands.jpg"
           },
           {
             "value": {
@@ -104510,7 +104436,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://autonomy.work/wp-content/uploads/2023/02/The-results-are-in-The-UKs-four-day-week-pilot.pdf"
           },
           {
             "value": {
@@ -104644,7 +104570,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/04/HappinessScaleImageTCSynd.jpg"
           },
           {
             "value": {
@@ -105424,7 +105351,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/08/brain-terrain-false-color.jpg"
           },
           {
             "value": {
@@ -105452,7 +105380,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/08/brain-terrain-b-w.jpg"
           },
           {
             "value": {
@@ -105839,7 +105768,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/12/HFLS3_galaxies_merging.jpg"
           },
           {
             "value": {
@@ -106213,7 +106143,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/567036/original/file-20231221-15-8f27sw.png?ixlib=rb-1.1.0&rect=26%2C15%2C1730%2C861&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -106269,7 +106200,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/567073/original/file-20231221-25-k58kdp.jpg?ixlib=rb-1.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -106339,7 +106271,8 @@
             "id": "pre011",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/567075/original/file-20231221-21-k58kdp.jpg?ixlib=rb-1.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -106672,7 +106605,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/11/direct-collapse.jpg"
           },
           {
             "value": {
@@ -106700,7 +106634,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/11/abell-2744-642x322.jpg"
           },
           {
             "value": {
@@ -107422,7 +107357,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/01/Cryo-electronTomographyOfCOVID19Virus-642x544.jpg"
           },
           {
             "value": {
@@ -107520,7 +107456,8 @@
             "id": "pre009",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/01/CryoETofAlgalCellChloroplast-642x998.jpg"
           },
           {
             "value": {
@@ -107562,7 +107499,8 @@
             "id": "pre012",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/01/CryoEMofHTLV-1Virus-642x434.jpg"
           },
           {
             "value": {
@@ -107712,7 +107650,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/09/squishbot_mission.jpg"
           },
           {
             "value": {
@@ -107889,7 +107828,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/02/QuantumResearcher1.jpg"
           },
           {
             "value": {
@@ -108066,7 +108006,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/01/IonocaloricCooling.gif"
           },
           {
             "value": {
@@ -108341,7 +108282,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/08/Energy-consumption-bitcoin-country-2.jpg"
           },
           {
             "value": {
@@ -108397,7 +108339,8 @@
             "id": "pre012",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/08/lifecycle-of-energy-consumption-2.jpg"
           },
           {
             "value": {
@@ -108547,7 +108490,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/02/RobotLight.jpg"
           },
           {
             "value": {
@@ -109483,7 +109427,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/02/GlacierMap.jpg"
           },
           {
             "value": {
@@ -110050,7 +109995,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/07/BrazialianSharpnoseSharkOnBeach.jpg"
           },
           {
             "value": {
@@ -110213,7 +110159,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/07/DiatomsLightMicroGraph642.jpg"
           },
           {
             "value": {
@@ -110362,7 +110309,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/sugar_teaspoon.jpg"
           },
           {
             "value": {
@@ -110390,7 +110338,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/green_fuel.jpg"
           },
           {
             "value": {
@@ -111060,7 +111009,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/595457/original/file-20240521-17-n4l402.jpeg?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -111374,7 +111324,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/LowCalorieSweetenerCupOfTea642.jpg"
           },
           {
             "value": {
@@ -111406,9 +111357,9 @@
           },
           {
             "value": {
-              "start": 1926,
-              "end": 2039,
-              "text": "i Lochlainn, a geriatric medicine researcher at King's College London, when the findings were published in March.",
+              "start": 4641,
+              "end": 4690,
+              "text": "The study was published in Nature Communications.",
               "labels": [
                 "url1"
               ]
@@ -111417,7 +111368,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": "https://www.kcl.ac.uk/news/daily-fibre-supplement-improves-older-brain-12-weeks"
+            "paper_link": "https://www.nature.com/articles/s41467-024-46116-y"
           },
           {
             "value": {
@@ -111445,7 +111396,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/TwinsSmiling642.jpg"
           },
           {
             "value": {
@@ -111487,7 +111439,8 @@
             "id": "pre010",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/OlderAdultsSmilingDoingJigsawAlzheimers642.jpg"
           },
           {
             "value": {
@@ -111653,7 +111606,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/575442/original/file-20240213-28-9m0ay7.png?ixlib=rb-1.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -111681,7 +111635,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/575444/original/file-20240213-30-vbeqfp.png?ixlib=rb-1.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -112288,7 +112243,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/06/cocoa_fruit_production.jpg"
           },
           {
             "value": {
@@ -112451,7 +112407,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/08/NUMTGraphic.jpg"
           },
           {
             "value": {
@@ -112962,7 +112919,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/fingerbone_denisovan_woman.jpg"
           },
           {
             "value": {
@@ -113004,7 +112962,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/denisovan_map_genetics.jpg"
           },
           {
             "value": {
@@ -113173,7 +113132,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/01/SangaySettelment_UpanoValley_Roads.jpg"
           },
           {
             "value": {
@@ -113201,7 +113161,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/01/SettlementsAndRoads_UpanoValley.jpg"
           },
           {
             "value": {
@@ -113243,7 +113204,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/01/NijiamanchSettelment_UpanoValley.jpg"
           },
           {
             "value": {
@@ -113418,7 +113380,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/04/BrainScans.jpg"
           },
           {
             "value": {
@@ -113623,7 +113586,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/08/hibi_gora.jpg"
           },
           {
             "value": {
@@ -113806,7 +113770,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/03/beethovenslockofhairaffixedtoletter.jpg"
           },
           {
             "value": {
@@ -113955,7 +113920,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/09/DicynodontArt-642x269.png"
           },
           {
             "value": {
@@ -113983,7 +113949,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/09/Daptocephalus_life_restoration-642x680.jpg"
           },
           {
             "value": {
@@ -114025,7 +113992,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/09/RockArtPaintingBasin-642x211.png"
           },
           {
             "value": {
@@ -114053,7 +114021,8 @@
             "id": "pre009",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/09/Kannemeyeria_NT_small.jpg"
           },
           {
             "value": {
@@ -114276,7 +114245,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/622824/original/file-20241001-22-zjnilz.jpg?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -114454,7 +114424,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/08/ColourShades.jpg"
           },
           {
             "value": {
@@ -114514,9 +114485,9 @@
           },
           {
             "value": {
-              "start": 3080,
-              "end": 3277,
-              "text": "color perception can be impacted in many ways, including through smell, and the results reported here add to what we know about language and cognition, and how the way we speak can train the brain.",
+              "start": 3529,
+              "end": 3582,
+              "text": "The research has been published in Language Learning.",
               "labels": [
                 "url1"
               ]
@@ -114525,7 +114496,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://onlinelibrary.wiley.com/doi/10.1111/lang.12645"
           },
           {
             "value": {
@@ -114814,7 +114785,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/02/examples_artifact_hands.jpg"
           },
           {
             "value": {
@@ -114991,7 +114963,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/41586_2024_8222_Fig8_ESM.jpeg"
           },
           {
             "value": {
@@ -115325,7 +115298,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/07/top-down.jpg"
           },
           {
             "value": {
@@ -115593,9 +115567,9 @@
           },
           {
             "value": {
-              "start": 488,
-              "end": 649,
-              "text": "Pacific Whale Foundation biologist Stephanie Stack is the senior author of a paper describing the interaction, which has been published in Marine Mammal Science.",
+              "start": 4332,
+              "end": 4393,
+              "text": "The team's paper has been published in Marine Mammal Science.",
               "labels": [
                 "url1"
               ]
@@ -115604,7 +115578,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://onlinelibrary.wiley.com/doi/full/10.1111/mms.13119"
           },
           {
             "value": {
@@ -115646,7 +115620,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/02/humpback-pair.jpg"
           },
           {
             "value": {
@@ -115674,7 +115649,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/02/humpback-sex.jpg"
           },
           {
             "value": {
@@ -115834,7 +115810,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/indus-dolphin.jpg"
           },
           {
             "value": {
@@ -115876,7 +115853,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/river-dophin-body.jpg"
           },
           {
             "value": {
@@ -116073,7 +116051,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-10/cuttleye.jpg"
           },
           {
             "value": {
@@ -116129,7 +116108,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-10/bluetail.jpg"
           },
           {
             "value": {
@@ -116171,7 +116151,8 @@
             "id": "pre011",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-10/anableps.jpg"
           },
           {
             "value": {
@@ -116227,7 +116208,8 @@
             "id": "pre015",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-10/mantis-shrimp.jpg"
           },
           {
             "value": {
@@ -116283,7 +116265,8 @@
             "id": "pre019",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-10/chitons.jpg"
           },
           {
             "value": {
@@ -116311,7 +116294,8 @@
             "id": "pre021",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2021-10/chiton-eyes.jpg"
           },
           {
             "value": {
@@ -116705,7 +116689,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/TerrorBirdArtistsImpressionParaphysornis.jpg"
           },
           {
             "value": {
@@ -116747,7 +116732,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/Red-leggedSeriemaDaintyModernAncestorsOfTerrorBird.jpg"
           },
           {
             "value": {
@@ -116790,7 +116776,8 @@
             "id": "c_D2JTfE5U",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/GiantCrocPurussaurus_brasilienses_Scale-e1730689617786.png"
           },
           {
             "value": {
@@ -116958,7 +116945,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/scientists-ct-scanned-thousands-of-natural-history-specimens-which-you-can-access-for-free-ummz-mammals-125621_Tolypeutes-matacus_RV_black-1-642x431.jpg"
           },
           {
             "value": {
@@ -117070,7 +117058,8 @@
             "id": "pre013",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/scientists-ct-scanned-thousands-of-natural-history-specimens-which-you-can-access-for-free-UMMZ-herps-31760_Sistrurus-catenatus_01-4-642x406.jpg"
           },
           {
             "value": {
@@ -117112,7 +117101,8 @@
             "id": "pre016",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/pregnantlizards-642x464.webp"
           },
           {
             "value": {
@@ -117154,7 +117144,8 @@
             "id": "pre019",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/CTSCAN6-642x780.png"
           },
           {
             "value": {
@@ -117182,7 +117173,8 @@
             "id": "pre021",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/CTSCAN8-642x427.png"
           },
           {
             "value": {
@@ -117196,7 +117188,8 @@
             "id": "pre022",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/CTSCAN7-642x780.png"
           },
           {
             "value": {
@@ -117210,7 +117203,8 @@
             "id": "pre023",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/CTSCAN3-642x610.png"
           },
           {
             "value": {
@@ -117253,7 +117247,8 @@
             "id": "W7gZJ_Pyaf",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/CTSCAN4-642x353.png"
           },
           {
             "from_id": "pre001",
@@ -117413,9 +117408,9 @@
           },
           {
             "value": {
-              "start": 3866,
+              "start": 3865,
               "end": 3910,
-              "text": "he study was published in Physical Review X.\\n\\n",
+              "text": "The study was published in Physical Review X.",
               "labels": [
                 "url1"
               ]
@@ -117424,13 +117419,13 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.14.021022"
           },
           {
             "value": {
               "start": 2306,
               "end": 2338,
-              "text": "colleagues write in their paper.\\n",
+              "text": "colleagues write in their paper.",
               "labels": [
                 "url1"
               ]
@@ -117439,7 +117434,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.14.021022"
           },
           {
             "value": {
@@ -117889,7 +117884,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/quantum-vortices-confi-642x851.jpg"
           },
           {
             "value": {
@@ -118663,7 +118659,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/SphinxFromTianglesShapeAnatomy.jpg"
           },
           {
             "value": {
@@ -118705,7 +118702,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/LowEnergyHighEnergyRedRightBlueLeftSphinxes.jpg"
           },
           {
             "value": {
@@ -118733,7 +118731,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/DiamondMandOfTriangleSphinxes.jpg"
           },
           {
             "value": {
@@ -119043,7 +119042,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/QuantumAtoms.jpg"
           },
           {
             "value": {
@@ -119248,7 +119248,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/09/cortical-thinning-brain-scans.jpg"
           },
           {
             "value": {
@@ -120024,9 +120025,9 @@
           },
           {
             "value": {
-              "start": 1972,
-              "end": 2113,
-              "text": "As the research is observational and based on self-reported answers, the team can't attribute the motivations directly to the act of sharing.",
+              "start": 4131,
+              "end": 4184,
+              "text": "This research was published in Research and Politics.",
               "labels": [
                 "url1"
               ]
@@ -120035,7 +120036,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://journals.sagepub.com/doi/10.1177/20531680231193514"
           },
           {
             "value": {
@@ -120271,7 +120272,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/01/deciphered-europes-ear-1-642x642.jpg"
           },
           {
             "value": {
@@ -120448,7 +120450,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/12/woman_paying_counter.jpg"
           },
           {
             "value": {
@@ -120626,7 +120629,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/576287/original/file-20240217-28-sdnnvv.jpg?ixlib=rb-1.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -121165,7 +121169,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/magnetar-radiation.jpg"
           },
           {
             "value": {
@@ -121329,7 +121334,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/02/SuperEarthNearStarInSpace.jpg"
           },
           {
             "value": {
@@ -121525,7 +121531,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/08/mars-terra-proposal.jpg"
           },
           {
             "value": {
@@ -121888,7 +121895,8 @@
             "id": "ZukxwBnM8V",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/05/cosmic-dawn-galaxies-body.jpg"
           },
           {
             "from_id": "pre001",
@@ -121988,7 +121996,8 @@
             "id": "UWf4DtNqcZ",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/07/stare.jpg"
           },
           {
             "value": {
@@ -122281,7 +122290,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/12/saturn-e-ring.jpg"
           },
           {
             "value": {
@@ -122309,7 +122319,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/12/bombardment.jpg"
           },
           {
             "value": {
@@ -122351,7 +122362,8 @@
             "id": "pre009",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/12/saturn-rings-cassini.jpg"
           },
           {
             "value": {
@@ -122540,7 +122552,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/06/BrainOrganoidGrowthBioprocessorSetup-642x619.jpg"
           },
           {
             "value": {
@@ -123777,7 +123790,8 @@
             "id": "pre012",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/12/robot_frazzled.jpg"
           },
           {
             "value": {
@@ -124262,7 +124276,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/05/EmergingWoman.jpg"
           },
           {
             "value": {
@@ -124549,7 +124564,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/641903/original/file-20250112-15-dzl2d5.jpg?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -124605,7 +124621,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/641904/original/file-20250112-15-sbkl97.jpg?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -124912,7 +124929,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/05/Karegar-Figure-4.jpg"
           },
           {
             "value": {
@@ -125075,7 +125093,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/641337/original/file-20250108-15-7jjoet.jpg?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -125103,7 +125122,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/01/WIldfiresWindsOneLoneHouse.jpg"
           },
           {
             "value": {
@@ -125330,9 +125350,9 @@
           },
           {
             "value": {
-              "start": 378,
-              "end": 483,
-              "text": " But when the change comes, it's going to happen fairly rapidly, according to research published in 2021.",
+              "start": 4001,
+              "end": 4049,
+              "text": "The research was published in Nature Geoscience.",
               "labels": [
                 "url1"
               ]
@@ -125341,7 +125361,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://www.nature.com/articles/s41561-021-00693-5"
           },
           {
             "value": {
@@ -125411,7 +125431,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/02/GrasshopperOnHumanHand642.jpg"
           },
           {
             "value": {
@@ -125579,7 +125600,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/06/CornfieldDryInDrought.jpg"
           },
           {
             "value": {
@@ -125743,7 +125765,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/04/car-flood-642.jpg"
           },
           {
             "value": {
@@ -125771,7 +125794,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/04/pollution-global-warming-642.jpg"
           },
           {
             "value": {
@@ -125991,7 +126015,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/01/ice-core-sample.jpg"
           },
           {
             "value": {
@@ -126230,7 +126255,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/10/GlobalTippingPointTemperaturesDiagra2025.jpg"
           },
           {
             "value": {
@@ -126499,7 +126525,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/664594/original/file-20250429-56-snrpib.jpg?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -126691,7 +126718,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/08/TumorGraph.jpg"
           },
           {
             "value": {
@@ -126894,7 +126922,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/11/MouseTest.jpg"
           },
           {
             "value": {
@@ -127346,9 +127375,9 @@
           },
           {
             "value": {
-              "start": 369,
-              "end": 494,
-              "text": "ar drinking by examining brain autopsy data from 1,781 individuals, correlating findings with their reported drinking habits.",
+              "start": 3796,
+              "end": 3848,
+              "text": "The research was published in the journal Neurology.",
               "labels": [
                 "url1"
               ]
@@ -127357,7 +127386,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://www.neurology.org/doi/10.1212/WNL.0000000000213555"
           },
           {
             "value": {
@@ -127385,7 +127414,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/06/Screen-Shot-2025-06-25-at-4.56.07-pm-642x213.png"
           },
           {
             "value": {
@@ -127766,7 +127796,8 @@
             "id": "pre009",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/12/blood-flow.jpg"
           },
           {
             "value": {
@@ -128064,7 +128095,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/11/MicrogliaScan.jpg"
           },
           {
             "value": {
@@ -128269,7 +128301,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/11/NeuronCharts.jpg"
           },
           {
             "value": {
@@ -128508,7 +128541,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/08/imaging.jpg"
           },
           {
             "value": {
@@ -128691,7 +128725,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/12/flowers.jpg"
           },
           {
             "value": {
@@ -128854,7 +128889,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/693015/original/file-20250926-56-27chzf.jpg?ixlib=rb-4.1.0&rect=0%2C141%2C4120%2C2317&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -128896,7 +128932,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/693497/original/file-20250929-56-yzg7es.JPG?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -128952,7 +128989,8 @@
             "id": "pre009",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/693496/original/file-20250929-56-hej0g4.jpg?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -128980,7 +129018,8 @@
             "id": "pre011",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/693499/original/file-20250929-56-yudcjq.jpg?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -129158,7 +129197,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/01/red_dice_642.jpg"
           },
           {
             "value": {
@@ -129308,7 +129348,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/08/urn_cambridge.org_id_binary_20250731114424167-0877_S0003598X25101397_S0003598X25101397_figu1.png"
           },
           {
             "value": {
@@ -129336,7 +129377,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/08/urn_cambridge.org_id_binary_20250731114424167-0877_S0003598X25101397_S0003598X25101397_fig5-642x691.png"
           },
           {
             "value": {
@@ -129493,7 +129535,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/05/Adult_bed_bug_Cimex_lectularius.jpg"
           },
           {
             "value": {
@@ -129792,7 +129835,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/12/PersonWearingGlassesThinking642.jpg"
           },
           {
             "value": {
@@ -129876,7 +129920,8 @@
             "id": "pre009",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/548389/original/file-20230914-9125-llzb2a.jpg?ixlib=rb-1.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -130026,7 +130071,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/12/1-s2.0-S0305440325002948-gr1.jpg"
           },
           {
             "value": {
@@ -130068,7 +130114,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/12/beachy-head-woman-full-width-facial-reconstruction-face-lab-liverpool-john-moores-university.jpg.thumb_.1920.1920-642x332.jpg"
           },
           {
             "value": {
@@ -130279,7 +130326,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/01/CrapetIMG_2024-18B-1-642x463.jpg"
           },
           {
             "value": {
@@ -130307,7 +130355,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/01/CavernCarvingPelvis-642x396.png"
           },
           {
             "value": {
@@ -130335,7 +130384,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/01/DeepGroovesMound-642x348.png"
           },
           {
             "value": {
@@ -130377,7 +130427,8 @@
             "id": "pre011",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/01/RiverValleyMap-642x615.png"
           },
           {
             "value": {
@@ -130572,7 +130623,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/12/Colorful-Brain-With-Swirls-1-642x361.jpg"
           },
           {
             "value": {
@@ -130656,7 +130708,8 @@
             "id": "pre011",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/12/Colorful-Blue-Eye--642x361.jpg"
           },
           {
             "value": {
@@ -130834,7 +130887,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/04/sunscreen-clothes-and-caves-may-have-helped-homo-sapiens-survive-41000-years-ago-Figure3-642x508.jpg"
           },
           {
             "value": {
@@ -130876,7 +130930,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/04/sunscreen-clothes-and-caves-may-have-helped-homo-sapiens-survive-41000-years-ago-Figure2-642x625.png"
           },
           {
             "value": {
@@ -131115,7 +131170,8 @@
             "id": "pre009",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/02/shrimp-structure.jpg"
           },
           {
             "value": {
@@ -131304,7 +131360,7 @@
             "value": {
               "start": 3175,
               "end": 3217,
-              "text": "The report has been published in Ethology.\\n\\n\\n\\n",
+              "text": "The report has been published in Ethology.",
               "labels": [
                 "url1"
               ]
@@ -131313,7 +131369,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://doi.org/10.1111/eth.70013"
           },
           {
             "value": {
@@ -131511,7 +131567,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/12/m_rspb20221002f03.png"
           },
           {
             "value": {
@@ -131654,7 +131711,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/12/grl71621-fig-0004-m-642x295.jpg"
           },
           {
             "value": {
@@ -131817,7 +131875,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/01/4-A-discharging-hydrothermal_flangeCredit-Schmidt-Ocean-Sciences-1.jpg"
           },
           {
             "value": {
@@ -131994,7 +132053,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/10/HuayracursorJaguensisOldestDinosaurYetReconstruction.jpg"
           },
           {
             "value": {
@@ -132440,7 +132500,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/05/signs.jpg"
           },
           {
             "value": {
@@ -132468,7 +132529,8 @@
             "id": "pre009",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/05/wave-results.jpg"
           },
           {
             "value": {
@@ -132820,7 +132882,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/10/NewtonsFirstLawPrincipia_R_U_642.jpg"
           },
           {
             "value": {
@@ -133149,7 +133212,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/12/quantum-measure.jpg"
           },
           {
             "value": {
@@ -133318,7 +133382,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/07/ClockDetail.jpg"
           },
           {
             "value": {
@@ -133537,7 +133602,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/07/EarthsMagneticFieldStructure-e1752481493228.png"
           },
           {
             "value": {
@@ -133565,7 +133631,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/07/NASASimulationOfMagneticPoleReversal.jpg"
           },
           {
             "value": {
@@ -133673,7 +133740,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/02/anvil-and-structure.jpg"
           },
           {
             "value": {
@@ -133715,7 +133783,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/02/iron-anvil.jpg"
           },
           {
             "value": {
@@ -133757,7 +133826,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/02/crystal_structure_fcc_FeHe025.jpg"
           },
           {
             "value": {
@@ -134039,7 +134109,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/11/cern_particle_accelerator_642-1.jpg"
           },
           {
             "value": {
@@ -134095,7 +134166,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/11/desktop_particle_accelerator_header-642x361.jpg"
           },
           {
             "value": {
@@ -134123,7 +134195,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/11/carbon_nanotubes_particle_accelerator_642.jpg"
           },
           {
             "value": {
@@ -134259,7 +134332,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/02/cracked_egg_642.jpg"
           },
           {
             "value": {
@@ -134408,7 +134482,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/09/neutrino-laser-642x912.png"
           },
           {
             "value": {
@@ -134558,7 +134633,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/09/Andrea-Thamm-Primordial_Black_Hole_Still_4k-642x361.jpg"
           },
           {
             "value": {
@@ -134707,7 +134783,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/07/roundabout_above_642.jpg"
           },
           {
             "value": {
@@ -135080,7 +135157,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/669226/original/file-20250521-86-2c6okj.png?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -135192,7 +135270,8 @@
             "id": "pre010",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/666635/original/file-20250508-56-xsvmkr.jpg?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -135384,7 +135463,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/01/DebunkingHandbookFlowChartForTacklingMisinformation.jpg"
           },
           {
             "value": {
@@ -135574,20 +135654,6 @@
               ]
             },
             "id": "pre005",
-            "from_name": "label",
-            "to_name": "text",
-            "type": "labels"
-          },
-          {
-            "value": {
-              "start": 2934,
-              "end": 3115,
-              "text": "Similarly, the extended amount of time spent on VMs may exacerbate negative perceptions of self-image, as well as concerns of critical evaluation.\"(Bryan Alexander/Flickr/CC BY 2.0)",
-              "labels": [
-                "img"
-              ]
-            },
-            "id": "pre006",
             "from_name": "label",
             "to_name": "text",
             "type": "labels"
@@ -135788,7 +135854,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/05/Increase-in-frequency-of-1-in-100-year-peak-summer-heat-extremes-in-selected-regions-attributable-to-the-top-10-and-1-of-emitters.jpg"
           },
           {
             "value": {
@@ -135872,7 +135939,8 @@
             "id": "pre011",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/02/boy_fan_heatwave_642.jpg"
           },
           {
             "value": {
@@ -136010,7 +136078,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/05/food-prod-642x581.png"
           },
           {
             "value": {
@@ -136173,7 +136242,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/07/ChemicalReaction.jpg"
           },
           {
             "value": {
@@ -136364,7 +136434,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/02/aurora-vermont.jpg"
           },
           {
             "value": {
@@ -136392,7 +136463,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/02/Van_Allen_radiation_belts.jpg"
           },
           {
             "value": {
@@ -137074,7 +137146,8 @@
             "id": "pre009",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-07/huge-meteor-maryborough-body-image1.jpg"
           },
           {
             "value": {
@@ -137130,7 +137203,8 @@
             "id": "pre013",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2019-07/maryborough-meterorite-close-up.jpg"
           },
           {
             "value": {
@@ -137172,7 +137246,8 @@
             "id": "pre016",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/MaryboroughMeteoriteInside.jpg"
           },
           {
             "value": {
@@ -137325,7 +137400,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2023/10/uranian-aurorae-body.jpg"
           },
           {
             "value": {
@@ -137353,7 +137429,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/03/naptune-jwst.jpg"
           },
           {
             "value": {
@@ -138114,7 +138191,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/03/IllustrationOfMarsDust-1.jpg"
           },
           {
             "value": {
@@ -138212,7 +138290,8 @@
             "id": "pre014",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/03/fine-spray-of-the-regolith-simulant-BP-1.jpg"
           },
           {
             "value": {
@@ -138479,9 +138558,9 @@
           },
           {
             "value": {
-              "start": 2651,
-              "end": 2660,
-              "text": "they writ",
+              "start": 2610,
+              "end": 2731,
+              "text": "\"Our upper limit on the C2-to-CN ratio,\" they write, \"places 3I/ATLAS among the most carbon-chain depleted comets known.\"",
               "labels": [
                 "url1"
               ]
@@ -138490,7 +138569,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://doi.org/10.48550/arXiv.2509.01647"
           },
           {
             "from_id": "pre006",
@@ -138652,7 +138731,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/04/snr-sgr.jpg"
           },
           {
             "value": {
@@ -138897,7 +138977,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/09/oxygen-magnetosphere.jpg"
           },
           {
             "value": {
@@ -139066,7 +139147,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/02/Majorana-1-001-4000px-1-1000x667-1.jpg"
           },
           {
             "value": {
@@ -139276,7 +139358,8 @@
             "id": "pre017",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/650276/original/file-20250220-32-2l8sr.png?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -139673,7 +139756,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/04/ConceptualIllustrationOfChickenMeatBioreactor.jpg"
           },
           {
             "value": {
@@ -139701,7 +139785,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/04/1125-fiberPoresInCulturedChickenMeat-e1744782450468.jpg"
           },
           {
             "value": {
@@ -139912,7 +139997,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/04/250418aa.jpg"
           },
           {
             "value": {
@@ -139940,7 +140026,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/04/250418af-642x285.jpg"
           },
           {
             "value": {
@@ -139968,7 +140055,8 @@
             "id": "pre010",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/04/250418ab-642x368.jpg"
           },
           {
             "value": {
@@ -139996,7 +140084,8 @@
             "id": "pre012",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/04/250418ae.jpg"
           },
           {
             "value": {
@@ -140118,7 +140207,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/12/google_search_phone_642.jpg"
           },
           {
             "value": {
@@ -140174,7 +140264,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/12/woman_typing_on_laptop_642.jpg"
           },
           {
             "value": {
@@ -140734,7 +140825,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/03/OctopusMatchingTheColorOfSurroundingKelpt.jpg"
           },
           {
             "value": {
@@ -141254,7 +141346,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/12/TrafficChart.jpg"
           },
           {
             "value": {
@@ -141479,7 +141572,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/CanadianArcticArchipelagoSeaIceWildfires-642x1118.jpg"
           },
           {
             "value": {
@@ -141657,7 +141751,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/ColdSpots.jpg"
           },
           {
             "value": {
@@ -141727,7 +141822,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/taklamakan_desert_642.jpg"
           },
           {
             "value": {
@@ -142199,7 +142295,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/sciadv.adt7125-f4-642x771.jpg"
           },
           {
             "value": {
@@ -142432,7 +142529,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/Wiley_ADVANCED-MATERIALS-210-280-350dpi-copy.jpeg"
           },
           {
             "value": {
@@ -142615,7 +142713,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/ResearcherInspectingBleachedReef.jpg"
           },
           {
             "value": {
@@ -142765,7 +142864,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/Screenshot-2026-02-10-at-16.15.25-642x497.png"
           },
           {
             "value": {
@@ -142976,7 +143076,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/Reserva-Ecologica-do-Guapiacu-REGUA-Cachoeiras-de-Macacu-Rio-de-Janeiro-642x361.jpg"
           },
           {
             "value": {
@@ -143139,7 +143240,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/file-20260211-56-jjdhsi-642x456.jpeg"
           },
           {
             "value": {
@@ -143195,7 +143297,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/file-20260211-66-q5mjl7-642x482.avif"
           },
           {
             "value": {
@@ -143429,7 +143532,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/TCells.jpg"
           },
           {
             "value": {
@@ -143660,7 +143764,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/11/Vegetables-on-plate-with-clock-.jpg"
           },
           {
             "value": {
@@ -143717,7 +143822,7 @@
             "from_name": "label",
             "to_name": "text",
             "type": "labels",
-            "paper_link": null
+            "paper_link": "https://doi.org/10.1037/bul0000492"
           },
           {
             "value": {
@@ -143897,7 +144002,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/WHOcancercases-642x449.png"
           },
           {
             "value": {
@@ -144060,7 +144166,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/EnzymeBinding.jpg"
           },
           {
             "value": {
@@ -144237,7 +144344,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/03/20260224_press_fukuoka-1en-1-642x320.png"
           },
           {
             "value": {
@@ -144428,7 +144536,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/MScells-642x324.png"
           },
           {
             "value": {
@@ -144577,7 +144686,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/neti_pot_use_642.jpg"
           },
           {
             "value": {
@@ -144605,7 +144715,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/amoeba_eating_bacteria_642.jpg"
           },
           {
             "value": {
@@ -144762,7 +144873,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/kidneys_diagram_642.jpg"
           },
           {
             "value": {
@@ -144926,7 +145038,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/03/Sapiens_neanderthal_comparison_en_blackbackground-642x334.png"
           },
           {
             "value": {
@@ -145383,7 +145496,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/helping_friend_feels_gorunded_642.jpg"
           },
           {
             "value": {
@@ -145467,7 +145581,8 @@
             "id": "pre010",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/short_walk_by_water_642.jpg"
           },
           {
             "value": {
@@ -145575,7 +145690,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/12/Parrot-On-Branch--642x361.jpg"
           },
           {
             "value": {
@@ -145939,7 +146055,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/03/yoga-sunset-01.jpg"
           },
           {
             "value": {
@@ -146183,7 +146300,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/MembraneGraphic.jpg"
           },
           {
             "value": {
@@ -146402,7 +146520,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/arrowheads-642x359.png"
           },
           {
             "value": {
@@ -146430,7 +146549,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/low-res.jpg"
           },
           {
             "value": {
@@ -146585,7 +146705,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/03/VegetablesKidGrumpyFood642.jpg"
           },
           {
             "value": {
@@ -146777,7 +146898,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/cave-bones.jpg"
           },
           {
             "value": {
@@ -146848,7 +146970,8 @@
             "id": "IQGpAil59n",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/mandible-in-situ.jpg"
           },
           {
             "value": {
@@ -146974,7 +147097,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/03/Little-foot-reconstruction-642x313.jpg"
           },
           {
             "value": {
@@ -147137,7 +147261,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/TripleJunction.jpg"
           },
           {
             "value": {
@@ -147446,7 +147571,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/DecoyBuildingSpidersAndTheirCreations-e1767655312416.jpg"
           },
           {
             "value": {
@@ -147671,7 +147797,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/2023_BoneRecovery_4-642x856.png"
           },
           {
             "value": {
@@ -147840,7 +147967,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/spike-dinosaur-642x255.jpeg"
           },
           {
             "value": {
@@ -147868,7 +147996,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/Haolong1_light-642x482.jpg"
           },
           {
             "value": {
@@ -148051,7 +148180,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/plume.jpg"
           },
           {
             "value": {
@@ -148459,7 +148589,8 @@
             "id": "pre015",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/03/An-adult-common-raven-advertises-its-territory-in-Yellowstone-National-Park-642x361.jpg"
           },
           {
             "value": {
@@ -148633,7 +148764,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/greenland_ice_642-1.jpg"
           },
           {
             "value": {
@@ -148661,7 +148793,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/711417/original/file-20260108-56-tzsrpk.jpg?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -148825,7 +148958,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/03/falling-cat.jpg"
           },
           {
             "value": {
@@ -148853,7 +148987,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/03/torsion-rig.jpg"
           },
           {
             "value": {
@@ -149008,7 +149143,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/03/tardigrades-1.jpg"
           },
           {
             "value": {
@@ -149289,7 +149425,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/12/FiberOpticCables642.jpg"
           },
           {
             "value": {
@@ -149331,7 +149468,8 @@
             "id": "pre010",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/03/quantum_entangled_teleport_642.jpg"
           },
           {
             "value": {
@@ -149492,7 +149630,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/scale_sizes_particles_642.jpg"
           },
           {
             "value": {
@@ -149655,7 +149794,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/Graphene-filament-642x543.png"
           },
           {
             "value": {
@@ -149818,7 +149958,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/03/PackedParticles.jpg"
           },
           {
             "value": {
@@ -150127,7 +150268,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/QuantumResearchers.jpg"
           },
           {
             "value": {
@@ -150316,7 +150458,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/noirlab2603c-642x361.jpg"
           },
           {
             "value": {
@@ -150494,7 +150637,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/ParticleAction.jpg"
           },
           {
             "value": {
@@ -150713,7 +150857,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/11/ScanningElectronMicrographOfASpermCellR_U_642.jpg"
           },
           {
             "value": {
@@ -150741,7 +150886,8 @@
             "id": "pre008",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2024/09/Untitled-design-1.jpg"
           },
           {
             "value": {
@@ -150916,7 +151062,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/images_large_ao5c09045_0005-642x360.jpeg"
           },
           {
             "value": {
@@ -151065,7 +151212,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/Online-Payment-Using-Credit-Card-And-Laptop-642x361.jpg"
           },
           {
             "value": {
@@ -151257,7 +151405,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/cancer-crime-graph.jpg"
           },
           {
             "value": {
@@ -151496,7 +151645,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/03/Solar-activity-Bill-Chaplin.jpg"
           },
           {
             "value": {
@@ -151538,7 +151688,8 @@
             "id": "pre010",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/09/solar-cycle-graph.jpg"
           },
           {
             "value": {
@@ -151713,7 +151864,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/03/peculiar-flow.jpg"
           },
           {
             "value": {
@@ -151862,7 +152014,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/image1-642x428.jpg"
           },
           {
             "value": {
@@ -151904,7 +152057,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/streaks-on-mercury-sho-1-642x599.jpg"
           },
           {
             "value": {
@@ -151947,7 +152101,8 @@
             "id": "95cv7s8mPM",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/image-642x428.jpg"
           },
           {
             "value": {
@@ -151961,7 +152116,8 @@
             "id": "GLn1QPNKDY",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/streaks-on-mercury-sho-642x200.jpg"
           },
           {
             "from_id": "pre001",
@@ -152129,7 +152285,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/water_escaping_mars_642.jpg"
           },
           {
             "value": {
@@ -152272,7 +152429,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/jwst-iron.jpg"
           },
           {
             "value": {
@@ -152477,7 +152635,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/mri_brain_pointing_642.jpg"
           },
           {
             "value": {
@@ -152641,7 +152800,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/aa56136-25-fig2-642x467.jpg"
           },
           {
             "value": {
@@ -152832,7 +152992,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/model.jpg"
           },
           {
             "value": {
@@ -152987,7 +153148,8 @@
             "id": "pre002",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/sperm-mice-and-mice-pups.jpg"
           },
           {
             "value": {
@@ -153015,7 +153177,8 @@
             "id": "pre004",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/Rodent-research-facility-used-on-the-International-Space-Station-642x361.jpg"
           },
           {
             "value": {
@@ -153151,7 +153314,8 @@
             "id": "pre007",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/03/m_pgag018f7_20260303_195058-642x229.jpg"
           },
           {
             "value": {
@@ -153370,7 +153534,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/03/disk-mag.jpg"
           },
           {
             "value": {
@@ -153547,7 +153712,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/NASANuclearReactorOnTheMoonWithPlanetaryBackground-642x361.jpg"
           },
           {
             "value": {
@@ -153908,7 +154074,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/organoids.jpg"
           },
           {
             "value": {
@@ -153936,7 +154103,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/02/DiagramForMiniBrainsEngineering-642x535.jpg"
           },
           {
             "value": {
@@ -154133,7 +154301,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/ResearcherWorking.jpg"
           },
           {
             "value": {
@@ -154557,7 +154726,8 @@
             "id": "pre006",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2026/01/StudyResults.jpg"
           },
           {
             "value": {
@@ -154755,7 +154925,8 @@
             "id": "pre005",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/718968/original/file-20260218-56-46p8j1.jpeg?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -154909,7 +155080,8 @@
             "id": "pre016",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://images.theconversation.com/files/718970/original/file-20260218-56-n2escc.jpeg?ixlib=rb-4.1.0&q=45&auto=format&w=754&fit=clip"
           },
           {
             "value": {
@@ -155107,7 +155279,8 @@
             "id": "pre003",
             "from_name": "label",
             "to_name": "text",
-            "type": "labels"
+            "type": "labels",
+            "image_url": "https://www.sciencealert.com/images/2025/12/WaterFiltration-642x518.png"
           },
           {
             "value": {

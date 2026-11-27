@@ -56,7 +56,7 @@ Extra Fields on 2 label types
 | Field | On| Desciption
 |---|---|---|
 |`paper_link` |`url1`| Url behind link |
-|`image_url` | `teasingImg`| image link for teasing images|
+|`image_url` | `teasingImg` or `img`| image link for teasing images|
 
 ### Label vocabulary
 

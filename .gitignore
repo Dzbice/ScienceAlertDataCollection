@@ -1,0 +1,31 @@
+# Virtual environments (uv creates .venv by default)
+.venv/
+venv/
+env/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Build & distribution artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Tooling & test caches (optional, good to have)
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
