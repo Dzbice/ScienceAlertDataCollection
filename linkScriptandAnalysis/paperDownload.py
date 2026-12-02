@@ -69,7 +69,7 @@ def linkIdentify(link):
      
 
 def main():
-    with open("linkSriptandAnalysis/link.json","r", encoding = "utf-8") as fp:
+    with open("linkScriptandAnalysis/links.json","r", encoding = "utf-8") as fp:
         links = json.load(fp)
     with open("linkScriptandAnalysis/log.txt","a") as log: 
         for index, link in links.items():
@@ -81,13 +81,13 @@ def main():
             kind, paper_id = linkIdentify(link)
             match kind: 
                 case "arxiv":
-                    result = arxivHandle.handle(paper_id, )
+                    result = arxivHandle.handler(paper_id,path )
                 case "nature":
-                    result = natureHandle.handle(paper_id, path)
+                    result = natureHandle.handler(paper_id, path)
                 case "doi":
-                    result = doiHandle.handle(paper_id, path)
+                    result = doiHandle.handler(paper_id, path)
                 case "none":
-                    result = genericHandle.handle(link, path)
+                    result = genericHandle.handler(link, path)
  
             status = "OK  " if result["ok"] else "FAIL"
             print(f"{status} {index} [{kind}] {link}")
