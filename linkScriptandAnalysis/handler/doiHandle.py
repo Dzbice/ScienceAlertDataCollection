@@ -1,16 +1,23 @@
 import requests
 
 
+HEADERS = {"User-Agent": "ScienceAlertDataCollection/0.1 (mailto:you@school.edu)"}
+
 def download_pdf(url, path):
     try:
-        response = requests.get(url, timeout=10)
-    except requests.exceptions.RequestException:
-        return False
-    if response.status_code != 200 or b"%PDF" not in response.content[:1024]:
-        return False
+        response = requests.get(url, headers=HEADERS, timeout=10)
+    except requests.exceptions.Timeout:
+        return False, "timeout"
+    except requests.exceptions.RequestException as e:
+        return False, f"request error: {e}"
+    if response.status_code != 200:
+        return False, f"status {response.status_code}"
+    if b"%PDF" not in response.content[:1024]:
+        content_type = response.headers.get("Content-Type", "?")
+        return False, f"not a PDF ({content_type})"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(response.content)
-    return True
+    return True, "saved"
 
 
 def get_pdf_urls(doi):
@@ -56,9 +63,10 @@ def handler(doi, path):
         return {"ok": False, "reason": "doi doesn't exist"}
 
     urls = get_pdf_urls(doi)
-    if not urls:
-        return {"ok": False, "reason": "no free copy found"}
+    reasons = []
     for url in urls:
-        if download_pdf(url, path):
+        ok, why = download_pdf(url, path)
+        if ok:
             return {"ok": True, "reason": "saved", "pdf_url": url}
-    return {"ok": False, "reason": f"all {len(urls)} copies failed to download"}
+        reasons.append(f"{url} -> {why}")
+    return {"ok": False, "reason": " | ".join(reasons)}

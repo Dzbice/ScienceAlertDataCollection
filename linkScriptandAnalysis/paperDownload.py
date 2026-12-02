@@ -47,7 +47,7 @@ def doiCheck(link):
         stripped = False
         for end in endings: 
             if doi.endswith(end):
-                doi.removesuffix(end)
+                doi = doi.removesuffix(end)
                 stripped = True
     doi = re.sub(r"/figures?/\d+$","",doi)
     if doi.startswith("10.1101/"):
@@ -73,7 +73,7 @@ def main():
         links = json.load(fp)
     with open("linkScriptandAnalysis/log.txt","a") as log: 
         for index, link in links.items():
-            path = Path(f"imgAndpaper/f{index}/paper{index}.pdf")
+            path = Path(f"imgAndpaper/{index}/paper{index}.pdf")
             if path.exists():
                 print(f"skip {index}, already exist")
                 continue

@@ -1,0 +1,656 @@
+{"index": "0", "link": "http://link.springer.com/article/10.1007/s00300-014-1514-x", "kind": "doi", "id": "10.1007/s00300-014-1514-x", "ok": false, "reason": "no free copy found"}
+{"index": "2", "link": "https://dx.doi.org/10.1038/nclimate2892", "kind": "nature", "id": "nclimate2892", "ok": false, "reason": "not written yet"}
+{"index": "3", "link": "http://pubs.acs.org/doi/pdfplus/10.1021/acs.est.5b03909", "kind": "doi", "id": "10.1021/acs.est.5b03909", "ok": false, "reason": "no free copy found"}
+{"index": "5", "link": "http://www.nature.com/nature/journal/v523/n7562/full/nature14673.html", "kind": "nature", "id": "nature14673", "ok": false, "reason": "not written yet"}
+{"index": "6", "link": "http://www.nature.com/nclimate/journal/vaop/ncurrent/full/nclimate2833.html", "kind": "nature", "id": "nclimate2833", "ok": false, "reason": "not written yet"}
+{"index": "7", "link": "http://www.nature.com/nature/journal/v526/n7573/full/nature15706.html", "kind": "nature", "id": "nature15706", "ok": false, "reason": "not written yet"}
+{"index": "8", "link": "http://link.springer.com/article/10.1007/s00244-015-0227-7", "kind": "doi", "id": "10.1007/s00244-015-0227-7", "ok": true, "reason": "saved", "pdf_url": "https://repository.library.noaa.gov/view/noaa/13720/noaa_13720_DS1.pdf"}
+{"index": "9", "link": "http://www.nature.com/ncomms/2015/151127/ncomms9849/full/ncomms9849.html", "kind": "nature", "id": "ncomms9849", "ok": false, "reason": "not written yet"}
+{"index": "10", "link": "http://www.nature.com/ngeo/journal/vaop/ncurrent/full/ngeo2590.html", "kind": "nature", "id": "ngeo2590", "ok": false, "reason": "not written yet"}
+{"index": "0", "link": "http://link.springer.com/article/10.1007/s00300-014-1514-x", "kind": "doi", "id": "10.1007/s00300-014-1514-x", "ok": false, "reason": "no free copy found"}
+{"index": "2", "link": "https://dx.doi.org/10.1038/nclimate2892", "kind": "nature", "id": "nclimate2892", "ok": false, "reason": "not written yet"}
+{"index": "3", "link": "http://pubs.acs.org/doi/pdfplus/10.1021/acs.est.5b03909", "kind": "doi", "id": "10.1021/acs.est.5b03909", "ok": false, "reason": "no free copy found"}
+{"index": "5", "link": "http://www.nature.com/nature/journal/v523/n7562/full/nature14673.html", "kind": "nature", "id": "nature14673", "ok": false, "reason": "not written yet"}
+{"index": "6", "link": "http://www.nature.com/nclimate/journal/vaop/ncurrent/full/nclimate2833.html", "kind": "nature", "id": "nclimate2833", "ok": false, "reason": "not written yet"}
+{"index": "7", "link": "http://www.nature.com/nature/journal/v526/n7573/full/nature15706.html", "kind": "nature", "id": "nature15706", "ok": false, "reason": "not written yet"}
+{"index": "8", "link": "http://link.springer.com/article/10.1007/s00244-015-0227-7", "kind": "doi", "id": "10.1007/s00244-015-0227-7", "ok": true, "reason": "saved", "pdf_url": "https://repository.library.noaa.gov/view/noaa/13720/noaa_13720_DS1.pdf"}
+{"index": "9", "link": "http://www.nature.com/ncomms/2015/151127/ncomms9849/full/ncomms9849.html", "kind": "nature", "id": "ncomms9849", "ok": false, "reason": "not written yet"}
+{"index": "10", "link": "http://www.nature.com/ngeo/journal/vaop/ncurrent/full/ngeo2590.html", "kind": "nature", "id": "ngeo2590", "ok": false, "reason": "not written yet"}
+{"index": "11", "link": "http://onlinelibrary.wiley.com/doi/10.1111/1747-0080.12226/abstract", "kind": "doi", "id": "10.1111/1747-0080.12226", "ok": false, "reason": "no free copy found"}
+{"index": "12", "link": "http://pubs.acs.org/doi/abs/10.1021/acs.jpcb.5b05351", "kind": "doi", "id": "10.1021/acs.jpcb.5b05351", "ok": false, "reason": "no free copy found"}
+{"index": "14", "link": "http://online.liebertpub.com/doi/abs/10.1089/jmf.2015.3448", "kind": "doi", "id": "10.1089/jmf.2015.3448", "ok": false, "reason": "no free copy found"}
+{"index": "15", "link": "http://www.nature.com/ncomms/2015/151009/ncomms9459/full/ncomms9459.html", "kind": "nature", "id": "ncomms9459", "ok": false, "reason": "not written yet"}
+{"index": "16", "link": "http://www.nature.com/nature/journal/v525/n7569/full/nature15371.html", "kind": "nature", "id": "nature15371", "ok": false, "reason": "not written yet"}
+{"index": "17", "link": "http://www.cell.com/current-biology/abstract/S0960-9822(15)00740-X?_returnURL=http://linkinghub.elsevier.com/retrieve/pii/S096098221500740X?showall=true", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "18", "link": "http://onlinelibrary.wiley.com/doi/10.1002/adfm.201502384/abstract", "kind": "doi", "id": "10.1002/adfm.201502384", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "20", "link": "https://dx.doi.org/10.1038/nn.4179", "kind": "nature", "id": "nn.4179", "ok": false, "reason": "not written yet"}
+{"index": "21", "link": "http://www.nature.com/articles/nature15757.epdf?referrer_access_token=sKDI3-kn9pauvdjxVQQyStRgN0jAjWel9jnR3ZoTv0OjfDpCJgDQlziTmSxMe3BeDon4SUUEzCOPw1kuT9SRsBs654d7TyWzqGkjflB19FRhdxvPc-A8eBiYeZqI-t-9G_UiubxHBGkwHUkzOfZV8EVOVs827Gs7l5RsBTcjKbS1Zk5wkUi0vIAkdXfsh_I2Hi1cyYxs1FgVwVLixl4uF55bJicrBAWOyajX1S5FWXlpkXllw9sC587FzJRTKZG_&tracking_referrer=www.scientificamerican.com", "kind": "nature", "id": "nature15757", "ok": false, "reason": "not written yet"}
+{"index": "22", "link": "http://onlinelibrary.wiley.com/doi/10.1002/evan.21464/abstract", "kind": "doi", "id": "10.1002/evan.21464", "ok": false, "reason": "no free copy found"}
+{"index": "24", "link": "http://www.cell.com/current-biology/abstract/S0960-9822(15)01019-2", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "25", "link": "http://www.mitpressjournals.org/doi/abs/10.1162/NECO_a_00769#.VnHtZpN97Vp", "kind": "doi", "id": "10.1162/NECO_a_00769", "ok": false, "reason": "no free copy found"}
+{"index": "29", "link": "http://www.nature.com/articles/srep16462", "kind": "nature", "id": "srep16462", "ok": false, "reason": "not written yet"}
+{"index": "30", "link": "http://www.nature.com/eye/journal/v21/n2/full/6702567a.html", "kind": "nature", "id": "6702567a", "ok": false, "reason": "not written yet"}
+{"index": "31", "link": "http://www.nature.com/news/gene-edited-micropigs-to-be-sold-as-pets-at-chinese-institute-1.18448", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "32", "link": "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4672551/", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "33", "link": "http://advances.sciencemag.org/content/1/8/e1500527", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "34", "link": "http://www.cell.com/current-biology/abstract/S0960-9822(15)00944-6", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "35", "link": "http://www.nature.com/articles/nature14903.epdf?referrer_access_token=u1F9XsQ8KeYBNnDMEeZi-NRgN0jAjWel9jnR3ZoTv0MFUMGBfhEB4r2S2kxH-HFloxX54AFoEpoP5HcCwh9Zbyt9HZMECQ7ORQGBg1Wf_FqPKrtst3ongcrKtI3Ex6l18c-VfXagTt4jEMvmJVwmWAbg7vK2csEzgpwlW-3lVoR7V0DlS8wFzWzAVsMmvQs57IskTybDI_gz1ySHPtx6dO8q9ReXmpp7oUyVAhr1HcinPHWUd_zNR_bJuVG-cuMf&tracking_referrer=www.abc.net.au", "kind": "nature", "id": "nature14903", "ok": false, "reason": "not written yet"}
+{"index": "36", "link": "http://link.springer.com/article/10.1007/s00338-015-1351-6", "kind": "doi", "id": "10.1007/s00338-015-1351-6", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "37", "link": "http://www.nature.com/articles/srep18102#ref23", "kind": "nature", "id": "srep18102", "ok": false, "reason": "not written yet"}
+{"index": "39", "link": "http://www.nature.com/nmat/journal/vaop/ncurrent/full/nmat4484.html", "kind": "nature", "id": "nmat4484", "ok": false, "reason": "not written yet"}
+{"index": "41", "link": "http://arxiv.org/pdf/1511.09054v1.pdf", "kind": "arxiv", "id": "1511.09054v1", "ok": false, "reason": "not written yet"}
+{"index": "43", "link": "http://www.nature.com/ncomms/2015/151113/ncomms9905/full/ncomms9905.html", "kind": "nature", "id": "ncomms9905", "ok": false, "reason": "not written yet"}
+{"index": "45", "link": "http://www.nature.com/articles/srep14575", "kind": "nature", "id": "srep14575", "ok": false, "reason": "not written yet"}
+{"index": "46", "link": "http://iopscience.iop.org/article/10.1088/2053-1583/2/4/045013", "kind": "doi", "id": "10.1088/2053-1583/2/4/045013", "ok": true, "reason": "saved", "pdf_url": "https://iopscience.iop.org/article/10.1088/2053-1583/2/4/045013/pdf"}
+{"index": "48", "link": "http://www.nature.com/nature/journal/v527/n7579/full/nature15768.html", "kind": "nature", "id": "nature15768", "ok": false, "reason": "not written yet"}
+{"index": "49", "link": "http://www.nature.com/ncomms/2015/150922/ncomms9433/full/ncomms9433.html", "kind": "nature", "id": "ncomms9433", "ok": false, "reason": "not written yet"}
+{"index": "50", "link": "http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.115.012301", "kind": "doi", "id": "10.1103/PhysRevLett.115.012301", "ok": true, "reason": "saved", "pdf_url": "https://repository.uantwerpen.be/docman/irua/5e8537/127038.pdf"}
+{"index": "51", "link": "http://www.nature.com/nnano/index.html", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "52", "link": "https://www.nature.com/nature/journal/v528/n7581/full/nature15754.html", "kind": "nature", "id": "nature15754", "ok": false, "reason": "not written yet"}
+{"index": "53", "link": "http://arxiv.org/abs/1509.08922", "kind": "arxiv", "id": "1509.08922", "ok": false, "reason": "not written yet"}
+{"index": "54", "link": "http://arxiv.org/abs/1507.03592", "kind": "arxiv", "id": "1507.03592", "ok": false, "reason": "not written yet"}
+{"index": "55", "link": "https://dx.doi.org/10.1126/science.aab1910", "kind": "doi", "id": "10.1126/science.aab1910", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/1509.07320"}
+{"index": "56", "link": "http://arc.aiaa.org/doi/abs/10.2514/6.2013-5414", "kind": "doi", "id": "10.2514/6.2013-5414", "ok": false, "reason": "no free copy found"}
+{"index": "57", "link": "http://arxiv.org/abs/1511.03689", "kind": "arxiv", "id": "1511.03689", "ok": false, "reason": "not written yet"}
+{"index": "58", "link": "http://www.nature.com/ncomms/2015/151222/ncomms9880/full/ncomms9880.html", "kind": "nature", "id": "ncomms9880", "ok": false, "reason": "not written yet"}
+{"index": "59", "link": "http://iopscience.iop.org/article/10.1088/2041-8205/814/1/L15/meta", "kind": "doi", "id": "10.1088/2041-8205/814/1/L15", "ok": true, "reason": "saved", "pdf_url": "https://iopscience.iop.org/article/10.1088/2041-8205/814/1/L15/pdf"}
+{"index": "60", "link": "http://www.nature.com/ngeo/journal/vaop/ncurrent/full/ngeo2583.html", "kind": "nature", "id": "ngeo2583", "ok": false, "reason": "not written yet"}
+{"index": "62", "link": "http://www.atmos-chem-phys.net/15/11835/2015/acp-15-11835-2015.html", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "64", "link": "http://onlinelibrary.wiley.com/doi/10.1002/adma.201504152/full", "kind": "doi", "id": "10.1002/adma.201504152", "ok": false, "reason": "no free copy found"}
+{"index": "65", "link": "http://pubs.acs.org/doi/abs/10.1021/acsami.5b07542?journalCode=aamick", "kind": "doi", "id": "10.1021/acsami.5b07542", "ok": false, "reason": "no free copy found"}
+{"index": "66", "link": "http://www.nature.com/nphoton/journal/vaop/ncurrent/full/nphoton.2015.182.html", "kind": "nature", "id": "nphoton.2015.182", "ok": false, "reason": "not written yet"}
+{"index": "67", "link": "http://pubs.acs.org/doi/abs/10.1021/acs.analchem.5b03323", "kind": "doi", "id": "10.1021/acs.analchem.5b03323", "ok": false, "reason": "no free copy found"}
+{"index": "68", "link": "http://pubs.acs.org/doi/abs/10.1021/acs.jpcc.5b07860", "kind": "doi", "id": "10.1021/acs.jpcc.5b07860", "ok": false, "reason": "no free copy found"}
+{"index": "69", "link": "http://pubs.acs.org/doi/10.1021/acsami.5b09784", "kind": "doi", "id": "10.1021/acsami.5b09784", "ok": false, "reason": "no free copy found"}
+{"index": "70", "link": "http://pubs.acs.org/doi/abs/10.1021/acs.estlett.5b00303", "kind": "doi", "id": "10.1021/acs.estlett.5b00303", "ok": false, "reason": "no free copy found"}
+{"index": "71", "link": "http://pubs.acs.org/doi/10.1021/acs.nanolett.5b03764", "kind": "doi", "id": "10.1021/acs.nanolett.5b03764", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "72", "link": "http://www.nature.com/ncomms/2015/151014/ncomms9616/full/ncomms9616.html", "kind": "nature", "id": "ncomms9616", "ok": false, "reason": "not written yet"}
+{"index": "73", "link": "http://arxiv.org/abs/1509.01549v1", "kind": "arxiv", "id": "1509.01549v1", "ok": false, "reason": "not written yet"}
+{"index": "74", "link": "http://www.thelancet.com/journals/lancet/article/PIIS0140-6736(16)31335-6/abstract", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "75", "link": "https://www.nature.com/ngeo/journal/vaop/ncurrent/full/ngeo2796.html", "kind": "nature", "id": "ngeo2796", "ok": false, "reason": "not written yet"}
+{"index": "76", "link": "http://www.nature.com/ncomms/2016/160613/ncomms11831/full/ncomms11831.html", "kind": "nature", "id": "ncomms11831", "ok": false, "reason": "not written yet"}
+{"index": "79", "link": "http://pubs.acs.org/doi/abs/10.1021/jacs.5b12354", "kind": "doi", "id": "10.1021/jacs.5b12354", "ok": false, "reason": "no free copy found"}
+{"index": "80", "link": "http://www.nature.com/nclimate/journal/vaop/ncurrent/full/nclimate3004.html", "kind": "nature", "id": "nclimate3004", "ok": false, "reason": "not written yet"}
+{"index": "81", "link": "http://www.nature.com/nature/journal/vaop/ncurrent/full/nature16512.html", "kind": "nature", "id": "nature16512", "ok": false, "reason": "not written yet"}
+{"index": "84", "link": "http://www.cell.com/cell-reports/abstract/S2211-1247(16)30687-8", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "85", "link": "http://pubs.acs.org/doi/abs/10.1021/jacs.6b02232", "kind": "doi", "id": "10.1021/jacs.6b02232", "ok": false, "reason": "no free copy found"}
+{"index": "86", "link": "http://www.nature.com/nnano/journal/vaop/ncurrent/full/nnano.2016.160.html", "kind": "nature", "id": "nnano.2016.160", "ok": false, "reason": "not written yet"}
+{"index": "88", "link": "http://www.nature.com/ng/journal/vaop/ncurrent/full/ng.3487.html", "kind": "nature", "id": "ng.3487", "ok": false, "reason": "not written yet"}
+{"index": "89", "link": "http://journals.cambridge.org/download.php?file=/2259_4988AE5E8E5D48B01CCF853D12102333_journals__ICE_S0899823X16000519a.pdf&cover=Y&code=8a7c367f1ac4ae28b38b329bcd41b762", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "90", "link": "http://www.nature.com/ng/journal/vaop/ncurrent/full/ng.3598.html", "kind": "nature", "id": "ng.3598", "ok": false, "reason": "not written yet"}
+{"index": "91", "link": "http://nature.com/articles/doi:10.1038/nm.4118", "kind": "nature", "id": "nm.4118", "ok": false, "reason": "not written yet"}
+{"index": "93", "link": "http://www.nature.com/nature/journal/vaop/ncurrent/full/nature16549.html", "kind": "nature", "id": "nature16549", "ok": false, "reason": "not written yet"}
+{"index": "94", "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0153220", "kind": "doi", "id": "10.1371/journal.pone.0153220", "ok": true, "reason": "saved", "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0153220&type=printable"}
+{"index": "96", "link": "https://elifesciences.org/content/5/e17113", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "98", "link": "http://www.nature.com/articles/srep20479", "kind": "nature", "id": "srep20479", "ok": false, "reason": "not written yet"}
+{"index": "100", "link": "http://www.nejm.org/doi/10.1056/NEJMoa1515319", "kind": "doi", "id": "10.1056/NEJMoa1515319", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "101", "link": "http://www.nature.com/ng/journal/vaop/ncurrent/full/ng.3736.html", "kind": "nature", "id": "ng.3736", "ok": false, "reason": "not written yet"}
+{"index": "103", "link": "http://onlinelibrary.wiley.com/doi/10.1002/2015GL067445/full", "kind": "doi", "id": "10.1002/2015GL067445", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "104", "link": "http://www.nature.com/articles/srep26911", "kind": "nature", "id": "srep26911", "ok": false, "reason": "not written yet"}
+{"index": "105", "link": "http://www.nature.com/articles/srep21848#author-information", "kind": "nature", "id": "srep21848", "ok": false, "reason": "not written yet"}
+{"index": "106", "link": "http://www.nature.com/nature/journal/vaop/ncurrent/full/nature18012.html", "kind": "nature", "id": "nature18012", "ok": false, "reason": "not written yet"}
+{"index": "107", "link": "https://peerj.com/articles/1895", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "108", "link": "http://onlinelibrary.wiley.com/doi/10.1002/anie.201607919/abstract", "kind": "doi", "id": "10.1002/anie.201607919", "ok": false, "reason": "no free copy found"}
+{"index": "109", "link": "http://www.nature.com/nphys/journal/vaop/ncurrent/full/nphys3632.html", "kind": "nature", "id": "nphys3632", "ok": false, "reason": "not written yet"}
+{"index": "110", "link": "http://www.nature.com/ncomms/2016/160628/ncomms12089/full/ncomms12089.html", "kind": "nature", "id": "ncomms12089", "ok": false, "reason": "not written yet"}
+{"index": "113", "link": "https://arxiv.org/abs/1605.08547", "kind": "arxiv", "id": "1605.08547", "ok": false, "reason": "not written yet"}
+{"index": "115", "link": "http://www.nature.com/nphys/journal/v12/n6/full/nphys3645.html", "kind": "nature", "id": "nphys3645", "ok": false, "reason": "not written yet"}
+{"index": "116", "link": "http://www.nature.com/nature/journal/vaop/ncurrent/full/nature17974.html", "kind": "nature", "id": "nature17974", "ok": false, "reason": "not written yet"}
+{"index": "119", "link": "http://journals.aps.org/prl/", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "120", "link": "https://arxiv.org/pdf/1611.02269v1.pdf", "kind": "arxiv", "id": "1611.02269v1", "ok": false, "reason": "not written yet"}
+{"index": "122", "link": "http://arxiv.org/abs/1602.01907", "kind": "arxiv", "id": "1602.01907", "ok": false, "reason": "not written yet"}
+{"index": "123", "link": "http://link.springer.com/article/10.1007/s10071-016-1001-6", "kind": "doi", "id": "10.1007/s10071-016-1001-6", "ok": false, "reason": "no free copy found"}
+{"index": "124", "link": "http://arxiv.org/abs/1603.04246", "kind": "arxiv", "id": "1603.04246", "ok": false, "reason": "not written yet"}
+{"index": "125", "link": "http://www.sciencedirect.com/science/article/pii/S0019103516302093", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "126", "link": "http://arxiv.org/abs/1607.06077v2", "kind": "arxiv", "id": "1607.06077v2", "ok": false, "reason": "not written yet"}
+{"index": "129", "link": "http://arxiv.org/abs/1601.07314", "kind": "arxiv", "id": "1601.07314", "ok": false, "reason": "not written yet"}
+{"index": "130", "link": "https://dx.doi.org/10.1021/acsnano.6b06111", "kind": "doi", "id": "10.1021/acsnano.6b06111", "ok": false, "reason": "no free copy found"}
+{"index": "131", "link": "http://onlinelibrary.wiley.com/doi/10.1002/adma.201505070/full", "kind": "doi", "id": "10.1002/adma.201505070", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/1512.04492"}
+{"index": "132", "link": "http://www.sciencedirect.com/science/article/pii/S0013468616301141", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "133", "link": "http://www.nature.com/nbt/journal/vaop/ncurrent/full/nbt.3428.html", "kind": "nature", "id": "nbt.3428", "ok": false, "reason": "not written yet"}
+{"index": "134", "link": "http://www.nature.com/nnano/journal/vaop/ncurrent/full/nnano.2015.309.html", "kind": "nature", "id": "nnano.2015.309", "ok": false, "reason": "not written yet"}
+{"index": "136", "link": "http://pubs.acs.org/doi/abs/10.1021/acsphotonics.5b00449", "kind": "doi", "id": "10.1021/acsphotonics.5b00449", "ok": false, "reason": "no free copy found"}
+{"index": "139", "link": "http://pubs.acs.org/doi/abs/10.1021/acsphotonics.6b00187", "kind": "doi", "id": "10.1021/acsphotonics.6b00187", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "140", "link": "http://www.nature.com/nature/journal/v544/n7650/full/nature22049.html", "kind": "nature", "id": "nature22049", "ok": false, "reason": "not written yet"}
+{"index": "141", "link": "https://www.nature.com/articles/nature24472", "kind": "nature", "id": "nature24472", "ok": false, "reason": "not written yet"}
+{"index": "143", "link": "https://www.nature.com/ncomms/", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "145", "link": "https://www.nature.com/articles/s41598-017-11971-x", "kind": "nature", "id": "s41598-017-11971-x", "ok": false, "reason": "not written yet"}
+{"index": "146", "link": "https://dx.doi.org/10.1002/2017JB014423", "kind": "doi", "id": "10.1002/2017JB014423", "ok": false, "reason": "no free copy found"}
+{"index": "147", "link": "https://dx.doi.org/10.1126/sciadv.1700782", "kind": "doi", "id": "10.1126/sciadv.1700782", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "149", "link": "https://www.elsevier.com/about/press-releases/research-and-journals/close-to-half-of-adults-and-one-quarter-of-kids-in-the-u.s.-regularly-consume-artificial-sweeteners", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "150", "link": "http://www.pnas.org/cgi/doi/10.1073/pnas.1715874115", "kind": "doi", "id": "10.1073/pnas.1715874115", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "151", "link": "http://www.nejm.org/doi/full/10.1056/NEJMicm1615038", "kind": "doi", "id": "10.1056/NEJMicm1615038", "ok": false, "reason": "no free copy found"}
+{"index": "152", "link": "https://www.nature.com/nature/journal/vaap/ncurrent/full/nature23301.html", "kind": "nature", "id": "nature23301", "ok": false, "reason": "not written yet"}
+{"index": "153", "link": "https://www.nature.com/articles/s41598-017-13282-7", "kind": "nature", "id": "s41598-017-13282-7", "ok": false, "reason": "not written yet"}
+{"index": "154", "link": "http://advances.sciencemag.org/content/3/11/eaao1617.full", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "155", "link": "http://www.cell.com/ajhg/fulltext/S0002-9297(17)30322-1", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "156", "link": "https://dx.doi.org/10.1016/j.jemermed.2017.08.006", "kind": "doi", "id": "10.1016/j.jemermed.2017.08.006", "ok": false, "reason": "no free copy found"}
+{"index": "157", "link": "https://doi.org/10.1645/16-63", "kind": "doi", "id": "10.1645/16-63", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "158", "link": "https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-017-0254-x", "kind": "doi", "id": "10.1186/s40168-017-0254-x", "ok": true, "reason": "saved", "pdf_url": "https://microbiomejournal.biomedcentral.com/track/pdf/10.1186/s40168-017-0254-x"}
+{"index": "159", "link": "http://journal.frontiersin.org/article/10.3389/fpsyg.2017.00752/full", "kind": "doi", "id": "10.3389/fpsyg.2017.00752", "ok": true, "reason": "saved", "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2017.00752/pdf"}
+{"index": "163", "link": "http://journals.sagepub.com/doi/abs/10.1177/0956797617713798", "kind": "doi", "id": "10.1177/0956797617713798", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "164", "link": "https://www.nature.com/articles/ncomms16046", "kind": "nature", "id": "ncomms16046", "ok": false, "reason": "not written yet"}
+{"index": "165", "link": "http://www.sciencedirect.com/science/article/pii/S001678781730113X", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "166", "link": "https://dx.doi.org/10.1038/nn.4505", "kind": "nature", "id": "nn.4505", "ok": false, "reason": "not written yet"}
+{"index": "167", "link": "https://www.nature.com/articles/s41562-017-0241-z", "kind": "nature", "id": "s41562-017-0241-z", "ok": false, "reason": "not written yet"}
+{"index": "168", "link": "https://dx.doi.org/10.1016/j.jaa.2016.11.002", "kind": "doi", "id": "10.1016/j.jaa.2016.11.002", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "169", "link": "https://www.nature.com/articles/nature25014", "kind": "nature", "id": "nature25014", "ok": false, "reason": "not written yet"}
+{"index": "171", "link": "http://link.springer.com/article/10.1007/s10211-016-0248-x", "kind": "doi", "id": "10.1007/s10211-016-0248-x", "ok": false, "reason": "no free copy found"}
+{"index": "172", "link": "http://www.sciencedirect.com/science/article/pii/S0022201117300824", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "174", "link": "https://www.nature.com/articles/s41559-017-0144", "kind": "nature", "id": "s41559-017-0144", "ok": false, "reason": "not written yet"}
+{"index": "176", "link": "http://www.cell.com/current-biology/fulltext/S0960-9822(17)31197-1", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "178", "link": "http://www.sciencedirect.com/science/article/pii/S0140196317301106?via=ihub", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "179", "link": "http://www.ikpress.org/abstract/6485", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "180", "link": "http://www.nature.com/articles/ncomms14260", "kind": "nature", "id": "ncomms14260", "ok": false, "reason": "not written yet"}
+{"index": "181", "link": "http://rspa.royalsocietypublishing.org/content/473/2200/20160770", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "182", "link": "https://www.nature.com/nphys/journal/vaop/ncurrent/full/nphys4113.html", "kind": "nature", "id": "nphys4113", "ok": false, "reason": "not written yet"}
+{"index": "183", "link": "https://www.nature.com/articles/s41565-017-0023-9", "kind": "nature", "id": "s41565-017-0023-9", "ok": false, "reason": "not written yet"}
+{"index": "184", "link": "http://pubs.acs.org/doi/abs/10.1021/acs.jpclett.7b01142", "kind": "doi", "id": "10.1021/acs.jpclett.7b01142", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "185", "link": "http://www.nature.com/nature/journal/v541/n7636/full/nature20604.html", "kind": "nature", "id": "nature20604", "ok": false, "reason": "not written yet"}
+{"index": "186", "link": "http://www.nature.com/nphys/journal/vaop/ncurrent/full/nphys4021.html", "kind": "nature", "id": "nphys4021", "ok": false, "reason": "not written yet"}
+{"index": "187", "link": "http://www.nature.com/articles/doi:10.1038/s41550-017-0061", "kind": "nature", "id": "s41550-017-0061", "ok": false, "reason": "not written yet"}
+{"index": "188", "link": "https://osf.io/rb5mj/", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "190", "link": "https://doi.org/10.3847/1538-3881/aa72df", "kind": "doi", "id": "10.3847/1538-3881/aa72df", "ok": true, "reason": "saved", "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-3881/aa72df/pdf"}
+{"index": "191", "link": "https://arxiv.org/abs/1710.09974", "kind": "arxiv", "id": "1710.09974", "ok": false, "reason": "not written yet"}
+{"index": "194", "link": "https://arxiv.org/pdf/1710.11130.pdf", "kind": "arxiv", "id": "1710.11130", "ok": false, "reason": "not written yet"}
+{"index": "196", "link": "https://www.nature.com/articles/s41467-017-00513-8", "kind": "nature", "id": "s41467-017-00513-8", "ok": false, "reason": "not written yet"}
+{"index": "197", "link": "https://www.nature.com/articles/ncomms15376", "kind": "nature", "id": "ncomms15376", "ok": false, "reason": "not written yet"}
+{"index": "199", "link": "https://arxiv.org/abs/1703.08862", "kind": "arxiv", "id": "1703.08862", "ok": false, "reason": "not written yet"}
+{"index": "200", "link": "https://www.nature.com/articles/ncomms15684", "kind": "nature", "id": "ncomms15684", "ok": false, "reason": "not written yet"}
+{"index": "201", "link": "http://www.journals.uchicago.edu/doi/10.1086/691462", "kind": "doi", "id": "10.1086/691462", "ok": false, "reason": "no free copy found"}
+{"index": "202", "link": "https://www.nanomedjournal.com/article/S1549-9634(17)30082-5/fulltext", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "203", "link": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.119.180511", "kind": "doi", "id": "10.1103/PhysRevLett.119.180511", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/1703.10302"}
+{"index": "204", "link": "https://arxiv.org/abs/1706.04208", "kind": "arxiv", "id": "1706.04208", "ok": false, "reason": "not written yet"}
+{"index": "205", "link": "http://www.cell.com/chem/fulltext/S2451-9294(17)30032-3", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "206", "link": "http://pubs.acs.org/doi/full/10.1021/acscentsci.6b00330", "kind": "doi", "id": "10.1021/acscentsci.6b00330", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "207", "link": "http://rsif.royalsocietypublishing.org/content/14/128/20160990", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "208", "link": "https://www.nature.com/articles/ncomms15354", "kind": "nature", "id": "ncomms15354", "ok": false, "reason": "not written yet"}
+{"index": "209", "link": "https://doi.org/10.1038/s41598-018-35051-w", "kind": "nature", "id": "s41598-018-35051-w", "ok": false, "reason": "not written yet"}
+{"index": "210", "link": "https://doi.org/10.1038/s41586-018-0320-y", "kind": "nature", "id": "s41586-018-0320-y", "ok": false, "reason": "not written yet"}
+{"index": "212", "link": "https://doi.org/10.1371/journal.pone.0200781", "kind": "doi", "id": "10.1371/journal.pone.0200781", "ok": true, "reason": "saved", "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0200781&type=printable"}
+{"index": "213", "link": "http://science.sciencemag.org/cgi/doi/10.1126/science.aat1953", "kind": "doi", "id": "10.1126/science.aat1953", "ok": false, "reason": "no free copy found"}
+{"index": "214", "link": "https://www.nature.com/articles/s41561-018-0169-6", "kind": "nature", "id": "s41561-018-0169-6", "ok": false, "reason": "not written yet"}
+{"index": "215", "link": "https://doi.org/10.1016/j.rse.2018.11.003", "kind": "doi", "id": "10.1016/j.rse.2018.11.003", "ok": false, "reason": "no free copy found"}
+{"index": "216", "link": "https://www.the-cryosphere.net/12/2955/2018/", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "217", "link": "https://journals.ametsoc.org/doi/full/10.1175/JCLI-D-17-0187.1", "kind": "doi", "id": "10.1175/JCLI-D-17-0187.1", "ok": false, "reason": "no free copy found"}
+{"index": "218", "link": "https://www.nature.com/articles/s41380-018-0298-8", "kind": "nature", "id": "s41380-018-0298-8", "ok": false, "reason": "not written yet"}
+{"index": "219", "link": "https://doi.org/10.1016/j.psyneuen.2018.04.010", "kind": "doi", "id": "10.1016/j.psyneuen.2018.04.010", "ok": false, "reason": "no free copy found"}
+{"index": "220", "link": "https://www.nature.com/articles/s41467-018-05772-7", "kind": "nature", "id": "s41467-018-05772-7", "ok": false, "reason": "not written yet"}
+{"index": "223", "link": "https://www.elsevier.com/books/human-brainstem/paxinos/978-0-12-814184-7", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "224", "link": "http://www.thelancet.com/journals/lancet/article/PIIS0140-6736(18)31766-5/fulltext", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "225", "link": "https://doi.org/10.1093/cercor/bhy102", "kind": "doi", "id": "10.1093/cercor/bhy102", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "226", "link": "http://www.sciencemag.org/news/2017/07/how-canadian-researchers-reconstituted-extinct-poxvirus-100000-using-mail-order-dna", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "227", "link": "https://www.nature.com/articles/s41598-018-25433-5", "kind": "nature", "id": "s41598-018-25433-5", "ok": false, "reason": "not written yet"}
+{"index": "228", "link": "http://www.cell.com/current-biology/fulltext/S0960-9822(17)31616-0", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "230", "link": "http://www.pnas.org/cgi/doi/10.1073/pnas.1801071115", "kind": "doi", "id": "10.1073/pnas.1801071115", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "232", "link": "http://www.cell.com/cell/fulltext/S0092-8674(18)30386-6", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "236", "link": "https://www.mitpressjournals.org/doi/abs/10.1162/opmi_a_00017", "kind": "doi", "id": "10.1162/opmi_a_00017", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "238", "link": "https://www.nature.com/articles/s41467-017-02742-3", "kind": "nature", "id": "s41467-017-02742-3", "ok": false, "reason": "not written yet"}
+{"index": "239", "link": "https://www.nature.com/articles/nature25474", "kind": "nature", "id": "nature25474", "ok": false, "reason": "not written yet"}
+{"index": "240", "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(18)30926-6", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "241", "link": "https://doi.org/10.1038/s41477-018-0259-x", "kind": "nature", "id": "s41477-018-0259-x", "ok": false, "reason": "not written yet"}
+{"index": "242", "link": "https://onlinelibrary.wiley.com/doi/abs/10.1002/ajpa.23723", "kind": "doi", "id": "10.1002/ajpa.23723", "ok": false, "reason": "no free copy found"}
+{"index": "245", "link": "https://www.nature.com/articles/s41467-018-04722-7", "kind": "nature", "id": "s41467-018-04722-7", "ok": false, "reason": "not written yet"}
+{"index": "246", "link": "https://www.nature.com/articles/s41598-018-23067-1", "kind": "nature", "id": "s41598-018-23067-1", "ok": false, "reason": "not written yet"}
+{"index": "247", "link": "https://www.frontiersin.org/articles/10.3389/feart.2018.00172/full", "kind": "doi", "id": "10.3389/feart.2018.00172", "ok": true, "reason": "saved", "pdf_url": "https://www.frontiersin.org/articles/10.3389/feart.2018.00172/pdf"}
+{"index": "248", "link": "https://arxiv.org/abs/1807.11562v1", "kind": "arxiv", "id": "1807.11562v1", "ok": false, "reason": "not written yet"}
+{"index": "249", "link": "https://www.nature.com/articles/s41586-018-0085-3", "kind": "nature", "id": "s41586-018-0085-3", "ok": false, "reason": "not written yet"}
+{"index": "251", "link": "https://www.nature.com/articles/nphoton.2014.95", "kind": "nature", "id": "nphoton.2014.95", "ok": false, "reason": "not written yet"}
+{"index": "252", "link": "https://www.nature.com/articles/s41377-018-0044-7", "kind": "nature", "id": "s41377-018-0044-7", "ok": false, "reason": "not written yet"}
+{"index": "253", "link": "https://phys.org/news/2017-02-artificial-intelligence-quantum.html", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "254", "link": "https://www.nature.com/articles/s41467-018-05706-3", "kind": "nature", "id": "s41467-018-05706-3", "ok": false, "reason": "not written yet"}
+{"index": "255", "link": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.8.021030", "kind": "doi", "id": "10.1103/PhysRevX.8.021030", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/1707.07031"}
+{"index": "256", "link": "http://science.sciencemag.org/content/359/6377/783", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "257", "link": "https://www.nature.com/articles/nature25176", "kind": "nature", "id": "nature25176", "ok": false, "reason": "not written yet"}
+{"index": "258", "link": "https://dx.doi.org/10.1126/sciadv.aao4513", "kind": "doi", "id": "10.1126/sciadv.aao4513", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/1603.03375"}
+{"index": "259", "link": "https://www.nature.com/articles/s41586-018-0480-9#ref-CR4", "kind": "nature", "id": "s41586-018-0480-9", "ok": false, "reason": "not written yet"}
+{"index": "263", "link": "https://www.nature.com/articles/d41586-018-04309-8", "kind": "nature", "id": "d41586-018-04309-8", "ok": false, "reason": "not written yet"}
+{"index": "265", "link": "https://seejane.org/wp-content/uploads/portray-her-full-report.pdf", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "266", "link": "https://doi.org/10.1007/JHEP04(2018)147", "kind": "doi", "id": "10.1007/JHEP04(2018)147", "ok": true, "reason": "saved", "pdf_url": "https://link.springer.com/content/pdf/10.1007/JHEP04(2018)147.pdf"}
+{"index": "267", "link": "https://www.nature.com/articles/s41550-018-0430-3", "kind": "nature", "id": "s41550-018-0430-3", "ok": false, "reason": "not written yet"}
+{"index": "268", "link": "https://www.nature.com/articles/s41598-017-15560-w", "kind": "nature", "id": "s41598-017-15560-w", "ok": false, "reason": "not written yet"}
+{"index": "269", "link": "https://dx.doi.org/10.1016/j.icarus.2018.08.026", "kind": "doi", "id": "10.1016/j.icarus.2018.08.026", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/1805.04115"}
+{"index": "270", "link": "http://iopscience.iop.org/article/10.3847/2041-8213/aaad6b/meta", "kind": "doi", "id": "10.3847/2041-8213/aaad6b", "ok": true, "reason": "saved", "pdf_url": "https://iopscience.iop.org/article/10.3847/2041-8213/aaad6b/pdf"}
+{"index": "271", "link": "http://science.sciencemag.org/cgi/doi/10.1126/science.aat8123", "kind": "doi", "id": "10.1126/science.aat8123", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/1812.01031"}
+{"index": "273", "link": "https://arxiv.org/abs/1810.00013", "kind": "arxiv", "id": "1810.00013", "ok": false, "reason": "not written yet"}
+{"index": "275", "link": "https://doi.org/10.1051/0004-6361/201833718", "kind": "doi", "id": "10.1051/0004-6361/201833718", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/1807.09409"}
+{"index": "277", "link": "https://dx.doi.org/10.1093/mnras/stx2812", "kind": "doi", "id": "10.1093/mnras/stx2812", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/1710.10268"}
+{"index": "279", "link": "https://arxiv.org/abs/1809.08632", "kind": "arxiv", "id": "1809.08632", "ok": false, "reason": "not written yet"}
+{"index": "280", "link": "https://doi.org/10.1016/j.chempr.2018.06.004", "kind": "doi", "id": "10.1016/j.chempr.2018.06.004", "ok": false, "reason": "no free copy found"}
+{"index": "282", "link": "https://arxiv.org/abs/1806.03208", "kind": "arxiv", "id": "1806.03208", "ok": false, "reason": "not written yet"}
+{"index": "284", "link": "https://pubs.acs.org/doi/10.1021/acsami.8b00521", "kind": "doi", "id": "10.1021/acsami.8b00521", "ok": false, "reason": "no free copy found"}
+{"index": "285", "link": "https://arxiv.org/pdf/1804.08473.pdf", "kind": "arxiv", "id": "1804.08473", "ok": false, "reason": "not written yet"}
+{"index": "286", "link": "https://www.technologyreview.com/s/608073/gene-editing-companies-hit-back-at-paper-that-criticized-crispr/", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "287", "link": "https://pubs.acs.org/doi/10.1021/acssuschemeng.8b03841", "kind": "doi", "id": "10.1021/acssuschemeng.8b03841", "ok": false, "reason": "no free copy found"}
+{"index": "288", "link": "https://doi.org/10.1073/pnas.1816541116", "kind": "doi", "id": "10.1073/pnas.1816541116", "ok": false, "reason": "no free copy found"}
+{"index": "289", "link": "https://www.nature.com/articles/s41467-019-12808-z/figures/2", "kind": "nature", "id": "s41467-019-12808-z", "ok": false, "reason": "not written yet"}
+{"index": "291", "link": "https://www.nature.com/articles/s41561-019-0357-z", "kind": "nature", "id": "s41561-019-0357-z", "ok": false, "reason": "not written yet"}
+{"index": "292", "link": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2018PA003379", "kind": "doi", "id": "10.1029/2018PA003379", "ok": false, "reason": "no free copy found"}
+{"index": "294", "link": "https://www.nature.com/articles/s41586-019-1855-2", "kind": "nature", "id": "s41586-019-1855-2", "ok": false, "reason": "not written yet"}
+{"index": "295", "link": "https://dx.doi.org/10.1029/2019JD030509", "kind": "doi", "id": "10.1029/2019JD030509", "ok": false, "reason": "no free copy found"}
+{"index": "296", "link": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018EF000820", "kind": "doi", "id": "10.1029/2018EF000820", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "297", "link": "https://subtbiol.pensoft.net/article/31467/element/4/421/", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "302", "link": "https://www.pnas.org/content/early/2019/11/05/1914395116", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "304", "link": "https://academic.oup.com/cercor/advance-article-abstract/doi/10.1093/cercor/bhz065/5430007?redirectedFrom=fulltext", "kind": "doi", "id": "10.1093/cercor/bhz065/5430007", "ok": false, "reason": "doi doesn't exist"}
+{"index": "307", "link": "https://www.who.int/immunization/newsroom/measles-data-2019/en/", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "308", "link": "https://link.springer.com/article/10.1007/s13238-019-00676-8", "kind": "doi", "id": "10.1007/s13238-019-00676-8", "ok": true, "reason": "saved", "pdf_url": "https://link.springer.com/content/pdf/10.1007/s13238-019-00676-8.pdf"}
+{"index": "310", "link": "https://dx.doi.org/10.1126/sciadv.aau7292", "kind": "doi", "id": "10.1126/sciadv.aau7292", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "312", "link": "https://www.ncbi.nlm.nih.gov/pubmed/30151178", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "313", "link": "https://doi.org/10.1542/peds.2019-2710", "kind": "doi", "id": "10.1542/peds.2019-2710", "ok": false, "reason": "no free copy found"}
+{"index": "316", "link": "https://www.nature.com/articles/s41562-019-0592-8", "kind": "nature", "id": "s41562-019-0592-8", "ok": false, "reason": "not written yet"}
+{"index": "317", "link": "https://onlinelibrary.wiley.com/doi/abs/10.1111/famp.12483", "kind": "doi", "id": "10.1111/famp.12483", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "319", "link": "https://royalsocietypublishing.org/doi/10.1098/rspb.2019.1910", "kind": "doi", "id": "10.1098/rspb.2019.1910", "ok": true, "reason": "saved", "pdf_url": "https://ora.ox.ac.uk/objects/uuid:49a5a005-ee17-4c12-820e-17a3345bd428/files/s2r36tx866"}
+{"index": "320", "link": "https://www.biorxiv.org/content/10.1101/544775v3", "kind": "doi", "id": "10.1101/544775", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "321", "link": "https://www.nature.com/articles/s41598-019-44296-y?_ga=2.45752160.517118638.1561503181-441485044.1552427687", "kind": "nature", "id": "s41598-019-44296-y", "ok": false, "reason": "not written yet"}
+{"index": "322", "link": "https://www.nature.com/articles/s41586-019-1067-9", "kind": "nature", "id": "s41586-019-1067-9", "ok": false, "reason": "not written yet"}
+{"index": "323", "link": "https://academic.oup.com/comnet/advance-article-abstract/doi/10.1093/comnet/cnz017/5485907?redirectedFrom=fulltext", "kind": "doi", "id": "10.1093/comnet/cnz017/5485907", "ok": false, "reason": "doi doesn't exist"}
+{"index": "325", "link": "https://www.nature.com/articles/s41559-019-0929-8", "kind": "nature", "id": "s41559-019-0929-8", "ok": false, "reason": "not written yet"}
+{"index": "327", "link": "https://www.nature.com/articles/s41467-019-09147-4", "kind": "nature", "id": "s41467-019-09147-4", "ok": false, "reason": "not written yet"}
+{"index": "328", "link": "https://link.springer.com/article/10.1007/s00265-019-2720-x", "kind": "doi", "id": "10.1007/s00265-019-2720-x", "ok": true, "reason": "saved", "pdf_url": "https://eprints.whiterose.ac.uk/id/eprint/148646/1/Franks_Final_version_SNA_paper_BEAS_D_19_00042.pdf"}
+{"index": "329", "link": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2019JB017792", "kind": "doi", "id": "10.1029/2019JB017792", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/1903.12574"}
+{"index": "330", "link": "https://doi.org/10.1016/j.matt.2019.08.015", "kind": "doi", "id": "10.1016/j.matt.2019.08.015", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "331", "link": "https://www.nature.com/articles/s41561-019-0492-6", "kind": "nature", "id": "s41561-019-0492-6", "ok": false, "reason": "not written yet"}
+{"index": "339", "link": "https://advances.sciencemag.org/content/5/5/eaav7610", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "341", "link": "https://www.nature.com/articles/s41586-019-1287-z", "kind": "nature", "id": "s41586-019-1287-z", "ok": false, "reason": "not written yet"}
+{"index": "342", "link": "https://arxiv.org/abs/1712.08052", "kind": "arxiv", "id": "1712.08052", "ok": false, "reason": "not written yet"}
+{"index": "343", "link": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/laboratory-recreation-of-the-draupner-wave-and-the-role-of-breaking-in-crossing-seas/65EA3294DAFD97A50C8046140B45F759", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "344", "link": "https://dx.doi.org/10.1126/sciadv.aao4513", "kind": "doi", "id": "10.1126/sciadv.aao4513", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/1603.03375"}
+{"index": "345", "link": "https://www.nature.com/articles/s41567-019-0583-8", "kind": "nature", "id": "s41567-019-0583-8", "ok": false, "reason": "not written yet"}
+{"index": "346", "link": "https://www.nature.com/articles/s41586-019-1051-4", "kind": "nature", "id": "s41586-019-1051-4", "ok": false, "reason": "not written yet"}
+{"index": "347", "link": "https://aip.scitation.org/doi/10.1063/1.5108538", "kind": "doi", "id": "10.1063/1.5108538", "ok": false, "reason": "no free copy found"}
+{"index": "348", "link": "https://www.nature.com/articles/s41586-019-1201-8", "kind": "nature", "id": "s41586-019-1201-8", "ok": false, "reason": "not written yet"}
+{"index": "350", "link": "https://www.nature.com/articles/s41598-019-40742-z", "kind": "nature", "id": "s41598-019-40742-z", "ok": false, "reason": "not written yet"}
+{"index": "351", "link": "https://doi.org/10.1073/pnas.1812168116", "kind": "doi", "id": "10.1073/pnas.1812168116", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "355", "link": "https://www.coalition-s.org/", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "356", "link": "https://academic.oup.com/restud/advance-article/doi/10.1093/restud/rdz003/5373087", "kind": "doi", "id": "10.1093/restud/rdz003/5373087", "ok": false, "reason": "doi doesn't exist"}
+{"index": "357", "link": "https://arxiv.org/abs/1810.11563", "kind": "arxiv", "id": "1810.11563", "ok": false, "reason": "not written yet"}
+{"index": "358", "link": "https://academic.oup.com/femsec/article/95/10/fiz127/5553461", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "359", "link": "https://doi.org/10.1038/s41586-019-1389-7", "kind": "nature", "id": "s41586-019-1389-7", "ok": false, "reason": "not written yet"}
+{"index": "360", "link": "https://www.nature.com/articles/s41586-019-1532-5", "kind": "nature", "id": "s41586-019-1532-5", "ok": false, "reason": "not written yet"}
+{"index": "361", "link": "https://academic.oup.com/mnras/article-abstract/488/1/512/5513475", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "363", "link": "https://science.sciencemag.org/content/365/6455/817", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "364", "link": "https://academic.oup.com/mnrasl/article/484/1/L54/5288002", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "365", "link": "https://doi.org/10.3847/1538-4357/ab0d7f", "kind": "doi", "id": "10.3847/1538-4357/ab0d7f", "ok": true, "reason": "saved", "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ab0d7f/pdf"}
+{"index": "366", "link": "https://www.liebertpub.com/doi/10.1089/ast.2018.1897", "kind": "doi", "id": "10.1089/ast.2018.1897", "ok": true, "reason": "saved", "pdf_url": "https://edoc.rki.de/bitstream/176904/6142/1/Limits%20of%20Life%20and%20the%20Habitability%20of%20Mars%20The%20ESA%20Space%20Experiment%20BIOMEX%20on%20the%20ISS.pdf"}
+{"index": "367", "link": "https://arxiv.org/abs/1905.08233", "kind": "arxiv", "id": "1905.08233", "ok": false, "reason": "not written yet"}
+{"index": "369", "link": "https://doi.org/10.1016/j.nanoen.2019.03.032", "kind": "doi", "id": "10.1016/j.nanoen.2019.03.032", "ok": false, "reason": "no free copy found"}
+{"index": "370", "link": "https://arxiv.org/pdf/1902.11097.pdf", "kind": "arxiv", "id": "1902.11097", "ok": false, "reason": "not written yet"}
+{"index": "372", "link": "https://www.nature.com/articles/s41467-019-10817-6", "kind": "nature", "id": "s41467-019-10817-6", "ok": false, "reason": "not written yet"}
+{"index": "373", "link": "https://www.nature.com/articles/s41586-018-0868-6", "kind": "nature", "id": "s41586-018-0868-6", "ok": false, "reason": "not written yet"}
+{"index": "374", "link": "https://www.pnas.org/cgi/doi/10.1073/pnas.1903500116", "kind": "doi", "id": "10.1073/pnas.1903500116", "ok": false, "reason": "no free copy found"}
+{"index": "376", "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.15336", "kind": "doi", "id": "10.1111/gcb.15336", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "378", "link": "https://doi.org/10.1029/2020GL088946", "kind": "doi", "id": "10.1029/2020GL088946", "ok": true, "reason": "saved", "pdf_url": "https://cdr.lib.unc.edu/downloads/7d279389t"}
+{"index": "379", "link": "https://pubs.acs.org/doi/abs/10.1021/acs.est.9b05608", "kind": "doi", "id": "10.1021/acs.est.9b05608", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "380", "link": "https://www.nature.com/articles/s41586-020-2727-5", "kind": "nature", "id": "s41586-020-2727-5", "ok": false, "reason": "not written yet"}
+{"index": "381", "link": "https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/solar-storms-may-trigger-sperm-whale-strandings-explanation-approaches-for-multiple-strandings-in-the-north-sea-in-2016/C70B7A535EFA936C0449C1730B647A74", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "382", "link": "https://www.nature.com/articles/s41586-020-2506-3#Sec4", "kind": "nature", "id": "s41586-020-2506-3", "ok": false, "reason": "not written yet"}
+{"index": "383", "link": "https://ccep.crawford.anu.edu.au/publication/ccep-working-paper/16742/carbon-pricing-efficacy-cross-country-evidence", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "384", "link": "https://esajournals.onlinelibrary.wiley.com/doi/abs/10.1002/fee.2149", "kind": "doi", "id": "10.1002/fee.2149", "ok": false, "reason": "no free copy found"}
+{"index": "385", "link": "https://www.nature.com/articles/s41598-020-61868-5", "kind": "nature", "id": "s41598-020-61868-5", "ok": false, "reason": "not written yet"}
+{"index": "386", "link": "https://zslpublications.onlinelibrary.wiley.com/doi/full/10.1002/rse2.176", "kind": "doi", "id": "10.1002/rse2.176", "ok": true, "reason": "saved", "pdf_url": "https://nora.nerc.ac.uk/id/eprint/526583/1/rse2.176.pdf"}
+{"index": "387", "link": "https://doi.org/10.1002/alz.12252", "kind": "doi", "id": "10.1002/alz.12252", "ok": true, "reason": "saved", "pdf_url": "https://lirias.kuleuven.be/retrieve/86c79afd-4d6b-4470-887f-5279946e5940"}
+{"index": "389", "link": "https://www.nature.com/articles/s41386-020-0718-8#Sec8", "kind": "nature", "id": "s41386-020-0718-8", "ok": false, "reason": "not written yet"}
+{"index": "390", "link": "https://www.nature.com/articles/s41586-020-03065-y", "kind": "nature", "id": "s41586-020-03065-y", "ok": false, "reason": "not written yet"}
+{"index": "391", "link": "https://www.nature.com/articles/s41560-020-0600-2#Sec5", "kind": "nature", "id": "s41560-020-0600-2", "ok": false, "reason": "not written yet"}
+{"index": "392", "link": "https://journals.lww.com/annalsplasticsurgery/Fulltext/2020/07001/Understanding_Breast_Implant_Illness,_Before_and.19.aspx", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "393", "link": "https://dx.doi.org/10.1016/j.bpj.2020.10.020", "kind": "doi", "id": "10.1016/j.bpj.2020.10.020", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2001.05331"}
+{"index": "396", "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)31558-0/fulltext", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "397", "link": "https://www.nature.com/articles/s41467-020-20085-4", "kind": "nature", "id": "s41467-020-20085-4", "ok": false, "reason": "not written yet"}
+{"index": "398", "link": "https://www.nature.com/articles/s41562-020-00982-w", "kind": "nature", "id": "s41562-020-00982-w", "ok": false, "reason": "not written yet"}
+{"index": "399", "link": "https://journals.sagepub.com/doi/abs/10.1177/0956797619837204", "kind": "doi", "id": "10.1177/0956797619837204", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "401", "link": "https://science.sciencemag.org/lookup/doi/10.1126/science.aaw8977", "kind": "doi", "id": "10.1126/science.aaw8977", "ok": false, "reason": "no free copy found"}
+{"index": "402", "link": "https://dx.doi.org/10.1016/j.jhevol.2020.102898", "kind": "doi", "id": "10.1016/j.jhevol.2020.102898", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "403", "link": "https://academic.oup.com/iob/article/2/1/obaa005/5799080", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "404", "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0225023", "kind": "doi", "id": "10.1371/journal.pone.0225023", "ok": true, "reason": "saved", "pdf_url": "https://repositorio-aberto.up.pt/bitstream/10216/145253/1/10.1371-journal.pone.0225023.pdf"}
+{"index": "406", "link": "https://doi.org/10.1126/sciadv.abb4205", "kind": "doi", "id": "10.1126/sciadv.abb4205", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "407", "link": "https://royalsocietypublishing.org/doi/10.1098/rsos.191959", "kind": "doi", "id": "10.1098/rsos.191959", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "408", "link": "https://www.sciencedirect.com/science/article/abs/pii/S003101821930447X", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "409", "link": "https://www.nature.com/articles/s41586-020-2561-9#Abs1", "kind": "nature", "id": "s41586-020-2561-9", "ok": false, "reason": "not written yet"}
+{"index": "410", "link": "https://www.nature.com/articles/s41561-020-0570-9", "kind": "nature", "id": "s41561-020-0570-9", "ok": false, "reason": "not written yet"}
+{"index": "411", "link": "https://royalsocietypublishing.org/doi/10.1098/rspb.2019.2702", "kind": "doi", "id": "10.1098/rspb.2019.2702", "ok": false, "reason": "no free copy found"}
+{"index": "412", "link": "https://academic.oup.com/gbe/article/12/10/1895/5889951", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "413", "link": "https://www.nature.com/articles/s41467-020-19958-5", "kind": "nature", "id": "s41467-020-19958-5", "ok": false, "reason": "not written yet"}
+{"index": "414", "link": "https://www.nature.com/articles/s41598-020-77301-w", "kind": "nature", "id": "s41598-020-77301-w", "ok": false, "reason": "not written yet"}
+{"index": "415", "link": "https://jamanetwork.com/journals/jama/fullarticle/2772299", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "421", "link": "https://openscience.bmj.com/content/4/1/e100051", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "422", "link": "https://www.nature.com/articles/s41567-019-0535-3", "kind": "nature", "id": "s41567-019-0535-3", "ok": false, "reason": "not written yet"}
+{"index": "424", "link": "https://doi.org/10.1038/s41567-020-0841-9", "kind": "nature", "id": "s41567-020-0841-9", "ok": false, "reason": "not written yet"}
+{"index": "425", "link": "https://www.nature.com/articles/s41586-020-2376-8", "kind": "nature", "id": "s41586-020-2376-8", "ok": false, "reason": "not written yet"}
+{"index": "426", "link": "https://www.nature.com/articles/s41586-020-2936-y", "kind": "nature", "id": "s41586-020-2936-y", "ok": false, "reason": "not written yet"}
+{"index": "427", "link": "https://www.nature.com/articles/s41586-020-2861-0", "kind": "nature", "id": "s41586-020-2861-0", "ok": false, "reason": "not written yet"}
+{"index": "428", "link": "https://arxiv.org/abs/2006.16957", "kind": "arxiv", "id": "2006.16957", "ok": false, "reason": "not written yet"}
+{"index": "429", "link": "https://www.nature.com/articles/s41563-020-0729-1", "kind": "nature", "id": "s41563-020-0729-1", "ok": false, "reason": "not written yet"}
+{"index": "430", "link": "https://www.medrxiv.org/content/10.1101/2020.04.16.20065920v1", "kind": "doi", "id": "10.1101/2020.04.16.20065920", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "432", "link": "https://doi.org/10.1038/s41550-020-01274-z", "kind": "nature", "id": "s41550-020-01274-z", "ok": false, "reason": "not written yet"}
+{"index": "433", "link": "http://arxiv.org/abs/2002.09497", "kind": "arxiv", "id": "2002.09497", "ok": false, "reason": "not written yet"}
+{"index": "434", "link": "https://arxiv.org/abs/2003.06191", "kind": "arxiv", "id": "2003.06191", "ok": false, "reason": "not written yet"}
+{"index": "435", "link": "https://www.nature.com/articles/s41586-019-1152-0", "kind": "nature", "id": "s41586-019-1152-0", "ok": false, "reason": "not written yet"}
+{"index": "436", "link": "https://iopscience.iop.org/article/10.3847/1538-4357/ab5d35", "kind": "doi", "id": "10.3847/1538-4357/ab5d35", "ok": true, "reason": "saved", "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ab5d35/pdf"}
+{"index": "437", "link": "https://doi.org/10.1051/0004-6361/202037813", "kind": "doi", "id": "10.1051/0004-6361/202037813", "ok": true, "reason": "saved", "pdf_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3133740/1?col=81522199370002711"}
+{"index": "438", "link": "https://doi.org/10.5281/zenodo.3747353", "kind": "doi", "id": "10.5281/zenodo.3747353", "ok": true, "reason": "saved", "pdf_url": "https://zenodo.org/record/3747353/files/AF12.2020.123.pdf"}
+{"index": "439", "link": "https://iopscience.iop.org/article/10.3847/PSJ/ab9eb1", "kind": "doi", "id": "10.3847/PSJ/ab9eb1", "ok": true, "reason": "saved", "pdf_url": "https://iopscience.iop.org/article/10.3847/PSJ/ab9eb1/pdf"}
+{"index": "440", "link": "https://arxiv.org/abs/2001.05601", "kind": "arxiv", "id": "2001.05601", "ok": false, "reason": "not written yet"}
+{"index": "441", "link": "https://iopscience.iop.org/article/10.3847/1538-4357/ab3bdf", "kind": "doi", "id": "10.3847/1538-4357/ab3bdf", "ok": true, "reason": "saved", "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ab3bdf/pdf"}
+{"index": "442", "link": "https://iopscience.iop.org/article/10.3847/2041-8213/ab672e", "kind": "doi", "id": "10.3847/2041-8213/ab672e", "ok": true, "reason": "saved", "pdf_url": "https://iopscience.iop.org/article/10.3847/2041-8213/ab672e/pdf"}
+{"index": "443", "link": "https://arxiv.org/abs/2003.03384", "kind": "arxiv", "id": "2003.03384", "ok": false, "reason": "not written yet"}
+{"index": "444", "link": "https://www.osapublishing.org/oe/fulltext.cfm?uri=oe-28-17-25460&id=434399###", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "445", "link": "https://doi.org/10.1364/OPTICA.394885", "kind": "doi", "id": "10.1364/OPTICA.394885", "ok": true, "reason": "saved", "pdf_url": "https://eprints.whiterose.ac.uk/id/eprint/166470/1/optica_7_10_1377.pdf"}
+{"index": "446", "link": "https://www.cell.com/chem/fulltext/S2451-9294(20)30310-7", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "447", "link": "https://www.nature.com/articles/s41928-020-0365-4", "kind": "nature", "id": "s41928-020-0365-4", "ok": false, "reason": "not written yet"}
+{"index": "449", "link": "https://arxiv.org/abs/1912.03416", "kind": "arxiv", "id": "1912.03416", "ok": false, "reason": "not written yet"}
+{"index": "450", "link": "https://www.sciencedirect.com/science/article/pii/S1742706120300520?via=ihub", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "451", "link": "https://www.nature.com/articles/s41598-021-94872-4", "kind": "nature", "id": "s41598-021-94872-4", "ok": false, "reason": "not written yet"}
+{"index": "453", "link": "https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196(21)00081-4/fulltext", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "455", "link": "https://www.nature.com/articles/s41558-021-01127-1", "kind": "nature", "id": "s41558-021-01127-1", "ok": false, "reason": "not written yet"}
+{"index": "458", "link": "https://science.sciencemag.org/lookup/doi/10.1126/science.abi9167", "kind": "doi", "id": "10.1126/science.abi9167", "ok": false, "reason": "no free copy found"}
+{"index": "459", "link": "https://www.tandfonline.com/doi/full/10.1080/13576275.2021.1878121?scroll=top&needAccess=true", "kind": "doi", "id": "10.1080/13576275.2021.1878121", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "460", "link": "https://www.nature.com/articles/s41586-021-03550-y", "kind": "nature", "id": "s41586-021-03550-y", "ok": false, "reason": "not written yet"}
+{"index": "462", "link": "https://science.sciencemag.org/content/371/6529/595", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "463", "link": "https://dx.doi.org/10.1056/NEJMc2033369", "kind": "doi", "id": "10.1056/NEJMc2033369", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "464", "link": "https://doi.org/10.1016/j.amepre.2020.12.018", "kind": "doi", "id": "10.1016/j.amepre.2020.12.018", "ok": false, "reason": "no free copy found"}
+{"index": "465", "link": "https://www.nature.com/articles/s41588-021-00955-3.pdf", "kind": "nature", "id": "s41588-021-00955-3", "ok": false, "reason": "not written yet"}
+{"index": "466", "link": "https://doi.org/10.1021/acs.estlett.1c00240", "kind": "doi", "id": "10.1021/acs.estlett.1c00240", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "467", "link": "https://www.embopress.org/doi/full/10.15252/msb.20209522", "kind": "doi", "id": "10.15252/msb.20209522", "ok": true, "reason": "saved", "pdf_url": "https://link.springer.com/content/pdf/10.15252/msb.20209522.pdf"}
+{"index": "469", "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(21)01112-X", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "470", "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)32661-1/fulltext", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "473", "link": "https://doi.org/10.1002/jcpy.1201", "kind": "doi", "id": "10.1002/jcpy.1201", "ok": false, "reason": "no free copy found"}
+{"index": "474", "link": "https://www.nature.com/articles/s41598-021-89386-y", "kind": "nature", "id": "s41598-021-89386-y", "ok": false, "reason": "not written yet"}
+{"index": "475", "link": "https://www.sciencedirect.com/science/article/pii/S2095927321006174", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "476", "link": "https://www.nature.com/articles/s41586-021-04018-9", "kind": "nature", "id": "s41586-021-04018-9", "ok": false, "reason": "not written yet"}
+{"index": "477", "link": "https://doi.org/10.1371/journal.pone.0254175", "kind": "doi", "id": "10.1371/journal.pone.0254175", "ok": true, "reason": "saved", "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0254175&type=printable"}
+{"index": "478", "link": "https://doi.org/10.1371/journal.pone.0240462", "kind": "doi", "id": "10.1371/journal.pone.0240462", "ok": true, "reason": "saved", "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0240462&type=printable"}
+{"index": "479", "link": "https://www.frontiersin.org/articles/10.3389/fcomm.2021.624486/full", "kind": "doi", "id": "10.3389/fcomm.2021.624486", "ok": true, "reason": "saved", "pdf_url": "https://www.frontiersin.org/articles/10.3389/fcomm.2021.624486/pdf"}
+{"index": "481", "link": "https://royalsocietypublishing.org/doi/full/10.1098/rspb.2021.0312#d1e1030", "kind": "doi", "id": "10.1098/rspb.2021.0312", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "482", "link": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020GL092261", "kind": "doi", "id": "10.1029/2020GL092261", "ok": true, "reason": "saved", "pdf_url": "https://ora.ox.ac.uk/objects/uuid:a21499e3-934e-4409-a97c-bf8710e5fc74/files/rfq977v012"}
+{"index": "483", "link": "https://royalsocietypublishing.org/doi/10.1098/rsif.2020.0701", "kind": "doi", "id": "10.1098/rsif.2020.0701", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2009.00776"}
+{"index": "484", "link": "https://doi.org/10.1016/j.isci.2021.102221", "kind": "doi", "id": "10.1016/j.isci.2021.102221", "ok": true, "reason": "saved", "pdf_url": "https://hal.science/hal-03381803v1/document"}
+{"index": "485", "link": "https://onlinelibrary.wiley.com/doi/10.1002/jmor.21356", "kind": "doi", "id": "10.1002/jmor.21356", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "486", "link": "https://doi.org/10.1101/2021.10.21.465334", "kind": "doi", "id": "10.1101/2021.10.21.465334", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "487", "link": "https://www.nature.com/articles/s41598-020-79311-0", "kind": "nature", "id": "s41598-020-79311-0", "ok": false, "reason": "not written yet"}
+{"index": "488", "link": "https://www.sciencedirect.com/science/article/abs/pii/S0092656621000982", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "492", "link": "https://arxiv.org/abs/2109.11953", "kind": "arxiv", "id": "2109.11953", "ok": false, "reason": "not written yet"}
+{"index": "493", "link": "https://www.nature.com/articles/s41586-020-03140-4", "kind": "nature", "id": "s41586-020-03140-4", "ok": false, "reason": "not written yet"}
+{"index": "494", "link": "https://go.redirectingat.com/?id=92X1590019&xcust=livescience_au_7874349488678451000&xs=1&url=https://www.nature.com/articles/nphys4147.epdf&sref=https://www.livescience.com/coldest-temperature-ever", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "495", "link": "https://link.springer.com/article/10.1140/epjc/s10052-018-5918-6", "kind": "doi", "id": "10.1140/epjc/s10052-018-5918-6", "ok": true, "reason": "saved", "pdf_url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-018-5918-6.pdf"}
+{"index": "496", "link": "https://www.nature.com/articles/s41567-020-01156-1", "kind": "nature", "id": "s41567-020-01156-1", "ok": false, "reason": "not written yet"}
+{"index": "497", "link": "https://www.nature.com/articles/s41563-020-00865-5", "kind": "nature", "id": "s41563-020-00865-5", "ok": false, "reason": "not written yet"}
+{"index": "498", "link": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.127.112701", "kind": "doi", "id": "10.1103/PhysRevLett.127.112701", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2109.06775"}
+{"index": "499", "link": "https://www.nature.com/articles/s41467-021-25547-x", "kind": "nature", "id": "s41467-021-25547-x", "ok": false, "reason": "not written yet"}
+{"index": "500", "link": "https://arxiv.org/abs/2109.12238", "kind": "arxiv", "id": "2109.12238", "ok": false, "reason": "not written yet"}
+{"index": "501", "link": "https://doi.org/10.1162/qss_a_00076", "kind": "doi", "id": "10.1162/qss_a_00076", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "503", "link": "https://www.nature.com/articles/s41586-021-03546-8", "kind": "nature", "id": "s41586-021-03546-8", "ok": false, "reason": "not written yet"}
+{"index": "504", "link": "https://arxiv.org/abs/2104.04519", "kind": "arxiv", "id": "2104.04519", "ok": false, "reason": "not written yet"}
+{"index": "505", "link": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stab1117/6249447", "kind": "doi", "id": "10.1093/mnras/stab1117/6249447", "ok": false, "reason": "doi doesn't exist"}
+{"index": "506", "link": "http://nature.com/articles/doi:10.1038/s41550-018-0453-9", "kind": "nature", "id": "s41550-018-0453-9", "ok": false, "reason": "not written yet"}
+{"index": "508", "link": "https://www.nature.com/articles/s41467-020-20705-z", "kind": "nature", "id": "s41467-020-20705-z", "ok": false, "reason": "not written yet"}
+{"index": "509", "link": "https://iopscience.iop.org/article/10.3847/1538-4357/ac0f75", "kind": "doi", "id": "10.3847/1538-4357/ac0f75", "ok": true, "reason": "saved", "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ac0f75/pdf"}
+{"index": "512", "link": "https://dx.doi.org/10.1073/pnas.2112672118", "kind": "doi", "id": "10.1073/pnas.2112672118", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "513", "link": "https://www.nature.com/articles/s41534-021-00440-z", "kind": "nature", "id": "s41534-021-00440-z", "ok": false, "reason": "not written yet"}
+{"index": "514", "link": "https://www.sciencedirect.com/science/article/pii/S0301421513003467", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "515", "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwab140/6342164?searchresult=1", "kind": "doi", "id": "10.1093/nsr/nwab140/6342164", "ok": false, "reason": "doi doesn't exist"}
+{"index": "516", "link": "https://pubs.acs.org/doi/10.1021/acsami.1c02368", "kind": "doi", "id": "10.1021/acsami.1c02368", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2011.01161"}
+{"index": "517", "link": "https://doi.ieeecomputersociety.org/10.1109/TAFFC.2021.3059043", "kind": "doi", "id": "10.1109/TAFFC.2021.3059043", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "518", "link": "https://www.sciencedirect.com/science/article/pii/S0304389421027461?via=ihub", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "519", "link": "https://www.annualreviews.org/doi/10.1146/annurev-environ-112420-014642", "kind": "doi", "id": "10.1146/annurev-environ-112420-014642", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "520", "link": "https://www.nature.com/articles/s41586-022-04946-0", "kind": "nature", "id": "s41586-022-04946-0", "ok": false, "reason": "not written yet"}
+{"index": "522", "link": "https://www.science.org/doi/10.1126/science.abn7950", "kind": "doi", "id": "10.1126/science.abn7950", "ok": false, "reason": "no free copy found"}
+{"index": "523", "link": "https://www.science.org/doi/10.1126/sciadv.abm9909", "kind": "doi", "id": "10.1126/sciadv.abm9909", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "524", "link": "https://www.nature.com/articles/s41467-022-33239-3", "kind": "nature", "id": "s41467-022-33239-3", "ok": false, "reason": "not written yet"}
+{"index": "526", "link": "https://www.nature.com/articles/s41558-022-01287-8", "kind": "nature", "id": "s41558-022-01287-8", "ok": false, "reason": "not written yet"}
+{"index": "527", "link": "https://doi.org/10.1016/j.hazl.2022.100072", "kind": "doi", "id": "10.1016/j.hazl.2022.100072", "ok": false, "reason": "no free copy found"}
+{"index": "528", "link": "https://www.nature.com/articles/s41380-022-01661-0", "kind": "nature", "id": "s41380-022-01661-0", "ok": false, "reason": "not written yet"}
+{"index": "529", "link": "https://www.pnas.org/doi/full/10.1073/pnas.2115276119", "kind": "doi", "id": "10.1073/pnas.2115276119", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "530", "link": "https://linkinghub.elsevier.com/retrieve/pii/S2666379122000428", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "531", "link": "https://doi.org/10.1038/s41467-022-34243-3", "kind": "nature", "id": "s41467-022-34243-3", "ok": false, "reason": "not written yet"}
+{"index": "532", "link": "https://www.science.org/doi/10.1126/sciadv.abn9867", "kind": "doi", "id": "10.1126/sciadv.abn9867", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "534", "link": "https://doi.org/10.7717/peerj.13122", "kind": "doi", "id": "10.7717/peerj.13122", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "536", "link": "https://www.nature.com/articles/s41591-022-01907-y", "kind": "nature", "id": "s41591-022-01907-y", "ok": false, "reason": "not written yet"}
+{"index": "537", "link": "https://doi.org/10.1016/j.paid.2021.110780", "kind": "doi", "id": "10.1016/j.paid.2021.110780", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "538", "link": "https://doi.org/10.1098/rspb.2022.0066", "kind": "doi", "id": "10.1098/rspb.2022.0066", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "539", "link": "https://journals.sagepub.com/doi/10.1177/09596836211060497", "kind": "doi", "id": "10.1177/09596836211060497", "ok": false, "reason": "no free copy found"}
+{"index": "541", "link": "https://doi.org/10.1093/sf/soac059", "kind": "doi", "id": "10.1093/sf/soac059", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "544", "link": "https://doi.org/10.1016/j.paid.2021.110780", "kind": "doi", "id": "10.1016/j.paid.2021.110780", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "545", "link": "https://doi.org/10.1038/s41467-018-08089-7", "kind": "nature", "id": "s41467-018-08089-7", "ok": false, "reason": "not written yet"}
+{"index": "546", "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.852248/full", "kind": "doi", "id": "10.3389/fpsyg.2022.852248", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "547", "link": "https://doi.org/10.1073/pnas.2117413119", "kind": "doi", "id": "10.1073/pnas.2117413119", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "549", "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(21)01544-X", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "550", "link": "https://www.nature.com/articles/s41561-021-00871-5", "kind": "nature", "id": "s41561-021-00871-5", "ok": false, "reason": "not written yet"}
+{"index": "551", "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(22)00485-7", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "552", "link": "https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-022-01303-5", "kind": "doi", "id": "10.1186/s12915-022-01303-5", "ok": true, "reason": "saved", "pdf_url": "https://bmcbiol.biomedcentral.com/track/pdf/10.1186/s12915-022-01303-5"}
+{"index": "554", "link": "https://journals.asm.org/doi/10.1128/aem.01391-22", "kind": "doi", "id": "10.1128/aem.01391-22", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "558", "link": "https://www.nature.com/articles/s41586-021-04292-7", "kind": "nature", "id": "s41586-021-04292-7", "ok": false, "reason": "not written yet"}
+{"index": "559", "link": "https://www.science.org/doi/10.1126/sciadv.abn2541", "kind": "doi", "id": "10.1126/sciadv.abn2541", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "560", "link": "https://www.nature.com/articles/s41467-022-28462-x", "kind": "nature", "id": "s41467-022-28462-x", "ok": false, "reason": "not written yet"}
+{"index": "561", "link": "https://www.nature.com/articles/s41567-021-01485-9", "kind": "nature", "id": "s41567-021-01485-9", "ok": false, "reason": "not written yet"}
+{"index": "562", "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.202211066", "kind": "doi", "id": "10.1002/anie.202211066", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "563", "link": "https://www.nature.com/articles/s41567-022-01591-2", "kind": "nature", "id": "s41567-022-01591-2", "ok": false, "reason": "not written yet"}
+{"index": "564", "link": "https://www.nature.com/articles/s41567-021-01463-1", "kind": "nature", "id": "s41567-021-01463-1", "ok": false, "reason": "not written yet"}
+{"index": "566", "link": "https://www.nature.com/articles/s41586-022-05117-x", "kind": "nature", "id": "s41586-022-05117-x", "ok": false, "reason": "not written yet"}
+{"index": "567", "link": "https://www.nature.com/articles/s41567-022-01633-9", "kind": "nature", "id": "s41567-022-01633-9", "ok": false, "reason": "not written yet"}
+{"index": "568", "link": "https://www.cambridge.org/core/journals/journal-of-roman-archaeology/article/role-of-drought-during-the-hunnic-incursions-into-centraleast-europe-in-the-4th-and-5th-c-ce/C036810C421F7D04C2F6985E6B548F20", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "570", "link": "https://www.pnas.org/doi/10.1073/pnas.2212224119", "kind": "doi", "id": "10.1073/pnas.2212224119", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "571", "link": "https://doi.org/10.1038/s41586-022-04423-8", "kind": "nature", "id": "s41586-022-04423-8", "ok": false, "reason": "not written yet"}
+{"index": "572", "link": "https://ajph.aphapublications.org/doi/10.2105/AJPH.2022.307094", "kind": "doi", "id": "10.2105/AJPH.2022.307094", "ok": false, "reason": "no free copy found"}
+{"index": "573", "link": "https://www.nature.com/articles/s41560-022-01135-1", "kind": "nature", "id": "s41560-022-01135-1", "ok": false, "reason": "not written yet"}
+{"index": "574", "link": "https://go.redirectingat.com/?id=92X1590019&xcust=livescience_au_9099816552348672000&xs=1&url=https://link.springer.com/article/10.1140/epjp/s13360-022-02768-7&sref=https://www.livescience.com/new-crystals-found-in-meteorite-dust", "kind": "doi", "id": "10.1140/epjp/s13360-022-02768-7", "ok": false, "reason": "no free copy found"}
+{"index": "575", "link": "https://www.science.org/doi/10.1126/science.abl7164", "kind": "doi", "id": "10.1126/science.abl7164", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2209.03871"}
+{"index": "576", "link": "https://academic.oup.com/mnras/article-abstract/512/2/2446/6542453", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "577", "link": "https://www.nature.com/articles/s41586-021-04272-x", "kind": "nature", "id": "s41586-021-04272-x", "ok": false, "reason": "not written yet"}
+{"index": "579", "link": "https://arxiv.org/abs/2208.06006", "kind": "arxiv", "id": "2208.06006", "ok": false, "reason": "not written yet"}
+{"index": "580", "link": "https://doi.org/10.1038/s41586-022-04841-8", "kind": "nature", "id": "s41586-022-04841-8", "ok": false, "reason": "not written yet"}
+{"index": "582", "link": "https://www.nature.com/articles/s41586-022-04755-5", "kind": "nature", "id": "s41586-022-04755-5", "ok": false, "reason": "not written yet"}
+{"index": "583", "link": "https://academic.oup.com/mnras/advance-article-abstract/doi/10.1093/mnras/stac3284/6825465", "kind": "doi", "id": "10.1093/mnras/stac3284/6825465", "ok": false, "reason": "doi doesn't exist"}
+{"index": "585", "link": "https://onlinelibrary.wiley.com/doi/10.1002/adma.202205096", "kind": "doi", "id": "10.1002/adma.202205096", "ok": false, "reason": "no free copy found"}
+{"index": "586", "link": "https://avs.scitation.org/doi/10.1116/5.0098057", "kind": "doi", "id": "10.1116/5.0098057", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2205.02716"}
+{"index": "587", "link": "https://www.science.org/doi/10.1126/sciadv.abq7469", "kind": "doi", "id": "10.1126/sciadv.abq7469", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "588", "link": "https://www.nature.com/articles/s41467-022-31216-4", "kind": "nature", "id": "s41467-022-31216-4", "ok": false, "reason": "not written yet"}
+{"index": "589", "link": "https://www.pnas.org/doi/10.1073/pnas.2201655119", "kind": "doi", "id": "10.1073/pnas.2201655119", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "591", "link": "https://doi.org/10.1038/s41586-021-04357-7", "kind": "nature", "id": "s41586-021-04357-7", "ok": false, "reason": "not written yet"}
+{"index": "592", "link": "https://doi.org/10.1038/s41562-022-01383-x", "kind": "nature", "id": "s41562-022-01383-x", "ok": false, "reason": "not written yet"}
+{"index": "593", "link": "https://dx.doi.org/10.1038/s41586-022-04504-8", "kind": "nature", "id": "s41586-022-04504-8", "ok": false, "reason": "not written yet"}
+{"index": "594", "link": "https://pubs.acs.org/doi/10.1021/acs.nanolett.1c03272", "kind": "doi", "id": "10.1021/acs.nanolett.1c03272", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2105.10849"}
+{"index": "596", "link": "https://www.nature.com/articles/s41558-023-01790-6", "kind": "nature", "id": "s41558-023-01790-6", "ok": false, "reason": "not written yet"}
+{"index": "598", "link": "https://doi.org/10.1073/pnas.2220924120", "kind": "doi", "id": "10.1073/pnas.2220924120", "ok": true, "reason": "saved", "pdf_url": "https://elib.dlr.de/200485/1/cirac%C3%AC-et-al-2023-melt-rates-in-the-kilometer-size-grounding-zone-of-petermann-glacier-greenland-before-and-during-a.pdf"}
+{"index": "599", "link": "https://www.mdpi.com/2673-4060/4/3/32", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "600", "link": "https://www.nature.com/articles/s41467-023-41219-4", "kind": "nature", "id": "s41467-023-41219-4", "ok": false, "reason": "not written yet"}
+{"index": "601", "link": "https://www.science.org/doi/10.1126/science.ade4248", "kind": "doi", "id": "10.1126/science.ade4248", "ok": true, "reason": "saved", "pdf_url": "https://www.osti.gov/servlets/purl/1992577"}
+{"index": "602", "link": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023GL104910", "kind": "doi", "id": "10.1029/2023GL104910", "ok": true, "reason": "saved", "pdf_url": "https://www.osti.gov/servlets/purl/2422194"}
+{"index": "603", "link": "https://dx.doi.org/10.1073/pnas.2306987120", "kind": "doi", "id": "10.1073/pnas.2306987120", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "604", "link": "https://www.nature.com/articles/s41586-022-05691-0", "kind": "nature", "id": "s41586-022-05691-0", "ok": false, "reason": "not written yet"}
+{"index": "605", "link": "https://royalsocietypublishing.org/doi/10.1098/rspb.2023.0464", "kind": "doi", "id": "10.1098/rspb.2023.0464", "ok": true, "reason": "saved", "pdf_url": "https://pure.iiasa.ac.at/id/eprint/18725/1/rspb.2023.0464.pdf"}
+{"index": "606", "link": "https://www.frontiersin.org/articles/10.3389/fpubh.2023.1199728/full", "kind": "doi", "id": "10.3389/fpubh.2023.1199728", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "607", "link": "https://elifesciences.org/articles/83604", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "609", "link": "https://doi.org/10.1038/s41591-022-02202-6", "kind": "nature", "id": "s41591-022-02202-6", "ok": false, "reason": "not written yet"}
+{"index": "610", "link": "https://www.nature.com/articles/s41467-022-28598-w", "kind": "nature", "id": "s41467-022-28598-w", "ok": false, "reason": "not written yet"}
+{"index": "611", "link": "https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-023-01212-4", "kind": "doi", "id": "10.1186/s13073-023-01212-4", "ok": true, "reason": "saved", "pdf_url": "https://genomemedicine.biomedcentral.com/counter/pdf/10.1186/s13073-023-01212-4"}
+{"index": "612", "link": "https://www.nejm.org/doi/10.1056/NEJMoa2302892", "kind": "doi", "id": "10.1056/NEJMoa2302892", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "613", "link": "https://onlinelibrary.wiley.com/doi/10.1111/jsr.13810", "kind": "doi", "id": "10.1111/jsr.13810", "ok": true, "reason": "saved", "pdf_url": "https://research.gold.ac.uk/id/eprint/32749/9/Journal%20of%20Sleep%20Research%20-%202023%20-%20Rauf%20-%20The%20associations%20between%20paranormal%20beliefs%20and%20sleep%20variables.pdf"}
+{"index": "614", "link": "https://www.sciencedirect.com/science/article/pii/S0191886923003409", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "615", "link": "https://royalsocietypublishing.org/doi/10.1098/rspb.2023.1174", "kind": "doi", "id": "10.1098/rspb.2023.1174", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "617", "link": "https://doi.org/10.1371/journal.pone.0282777", "kind": "doi", "id": "10.1371/journal.pone.0282777", "ok": true, "reason": "saved", "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0282777&type=printable"}
+{"index": "618", "link": "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/lidar-analyses-in-the-contiguous-miradorcalakmul-karst-basin-guatemala-an-introduction-to-new-perspectives-on-regional-early-maya-socioeconomic-and-political-organization/31075DFA8ADBAA5E7C7320CA6DB93E5E", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "619", "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0281904", "kind": "doi", "id": "10.1371/journal.pone.0281904", "ok": true, "reason": "saved", "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0281904&type=printable"}
+{"index": "620", "link": "https://www.cambridge.org/core/journals/bjpsych-open/article/psychotic-and-autistic-t[\u2026]nship-with-creative-beliefs/A404241D8126664D0EDD1989288F431D", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "621", "link": "https://www.mdpi.com/2076-2615/12/13/1622/htm", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "622", "link": "https://dx.doi.org/10.1073/pnas.2208607120", "kind": "doi", "id": "10.1073/pnas.2208607120", "ok": true, "reason": "saved", "pdf_url": "https://biblio.vub.ac.be/vubirfiles/105568530/95832517.pdf"}
+{"index": "624", "link": "https://dx.doi.org/10.1038/s41561-022-01116-9", "kind": "nature", "id": "s41561-022-01116-9", "ok": false, "reason": "not written yet"}
+{"index": "625", "link": "https://www.cambridge.org/core/journals/journal-of-clinical-and-translational-science/article/environmental-chemical-exposures-in-the-urine-of-dogs-and-people-sharing-the-same-households/C3F9330A4AA7723FE78CE5D492071F55", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "626", "link": "https://doi.org/10.1016/j.ympev.2023.107705", "kind": "doi", "id": "10.1016/j.ympev.2023.107705", "ok": false, "reason": "no free copy found"}
+{"index": "628", "link": "https://peerj.com/articles/15131/", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "629", "link": "https://doi.org/10.1016/j.rse.2022.113389", "kind": "doi", "id": "10.1016/j.rse.2022.113389", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "630", "link": "http://www.science.org/doi/10.1126/sciadv.adh4443", "kind": "doi", "id": "10.1126/sciadv.adh4443", "ok": true, "reason": "saved", "pdf_url": "https://air.unimi.it/bitstream/2434/989148/2/sciadv.adh4443.pdf"}
+{"index": "632", "link": "https://www.medrxiv.org/content/10.1101/2023.03.18.23287435v1", "kind": "doi", "id": "10.1101/2023.03.18.23287435", "ok": true, "reason": "saved", "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2023/03/18/2023.03.18.23287435.full.pdf"}
+{"index": "634", "link": "https://doi.org/10.1016/j.psychres.2023.115449", "kind": "doi", "id": "10.1016/j.psychres.2023.115449", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "635", "link": "https://arxiv.org/abs/2301.00026", "kind": "arxiv", "id": "2301.00026", "ok": false, "reason": "not written yet"}
+{"index": "636", "link": "https://pubs.acs.org/doi/10.1021/ar1001318", "kind": "doi", "id": "10.1021/ar1001318", "ok": false, "reason": "no free copy found"}
+{"index": "637", "link": "https://doi.org/10.1103/PhysRevResearch.5.033110", "kind": "doi", "id": "10.1103/PhysRevResearch.5.033110", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2212.04547"}
+{"index": "638", "link": "https://www.science.org/doi/10.1126/sciadv.abq3903", "kind": "doi", "id": "10.1126/sciadv.abq3903", "ok": true, "reason": "saved", "pdf_url": "https://www.osti.gov/servlets/purl/1908371"}
+{"index": "639", "link": "https://www.nature.com/articles/s41550-023-01941-x", "kind": "nature", "id": "s41550-023-01941-x", "ok": false, "reason": "not written yet"}
+{"index": "640", "link": "https://www.degruyter.com/document/doi/10.1515/nanoph-2023-0126/html", "kind": "doi", "id": "10.1515/nanoph-2023-0126/html", "ok": false, "reason": "doi doesn't exist"}
+{"index": "641", "link": "https://arxiv.org/abs/2305.03887", "kind": "arxiv", "id": "2305.03887", "ok": false, "reason": "not written yet"}
+{"index": "642", "link": "https://www.science.org/doi/10.1126/science.adf4272", "kind": "doi", "id": "10.1126/science.adf4272", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2210.06309"}
+{"index": "644", "link": "https://www.nature.com/articles/s41586-022-05543-x", "kind": "nature", "id": "s41586-022-05543-x", "ok": false, "reason": "not written yet"}
+{"index": "645", "link": "https://www.nature.com/articles/s41467-023-36351-0", "kind": "nature", "id": "s41467-023-36351-0", "ok": false, "reason": "not written yet"}
+{"index": "647", "link": "https://autonomy.work/wp-content/uploads/2023/02/The-results-are-in-The-UKs-four-day-week-pilot.pdf", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "649", "link": "https://doi.org/10.1177/13505084221074037", "kind": "doi", "id": "10.1177/13505084221074037", "ok": true, "reason": "saved", "pdf_url": "https://openaccess.city.ac.uk/id/eprint/27410/1/Coworking_v32R2FINAL.pdf"}
+{"index": "651", "link": "https://journals.sagepub.com/doi/10.1177/01410768231209001", "kind": "doi", "id": "10.1177/01410768231209001", "ok": true, "reason": "saved", "pdf_url": "https://ora.ox.ac.uk/objects/uuid:748e2afb-d053-44c0-87bb-ba9ecaac8648/files/ssf2686613"}
+{"index": "653", "link": "https://arxiv.org/abs/2305.18521", "kind": "arxiv", "id": "2305.18521", "ok": false, "reason": "not written yet"}
+{"index": "655", "link": "https://arxiv.org/abs/2308.16620", "kind": "arxiv", "id": "2308.16620", "ok": false, "reason": "not written yet"}
+{"index": "656", "link": "https://www.aanda.org/component/article?access=doi&doi=10.1051/0004-6361/202140845", "kind": "doi", "id": "10.1051/0004-6361/202140845", "ok": true, "reason": "saved", "pdf_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3250971/1?col=81522199370002711"}
+{"index": "658", "link": "https://www.nature.com/articles/s41526-017-0020-1", "kind": "nature", "id": "s41526-017-0020-1", "ok": false, "reason": "not written yet"}
+{"index": "659", "link": "https://arxiv.org/abs/2305.15458", "kind": "arxiv", "id": "2305.15458", "ok": false, "reason": "not written yet"}
+{"index": "661", "link": "https://onlinelibrary.wiley.com/doi/10.1002/advs.202204931", "kind": "doi", "id": "10.1002/advs.202204931", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2211.14055"}
+{"index": "664", "link": "https://dx.doi.org/10.1126/sciadv.adh9962", "kind": "doi", "id": "10.1126/sciadv.adh9962", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2302.14331"}
+{"index": "665", "link": "https://www.nature.com/articles/s41467-022-35285-3", "kind": "nature", "id": "s41467-022-35285-3", "ok": false, "reason": "not written yet"}
+{"index": "666", "link": "https://www.science.org/doi/10.1126/science.ade1696", "kind": "doi", "id": "10.1126/science.ade1696", "ok": false, "reason": "no free copy found"}
+{"index": "668", "link": "https://onlinelibrary.wiley.com/doi/10.1002/advs.202206752", "kind": "doi", "id": "10.1002/advs.202206752", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "671", "link": "https://doi.org/10.1038/s41586-024-07672-x", "kind": "nature", "id": "s41586-024-07672-x", "ok": false, "reason": "not written yet"}
+{"index": "672", "link": "https://www.pnas.org/doi/10.1073/pnas.2211711120", "kind": "doi", "id": "10.1073/pnas.2211711120", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "673", "link": "https://www.nature.com/articles/s43247-024-01313-x", "kind": "nature", "id": "s43247-024-01313-x", "ok": false, "reason": "not written yet"}
+{"index": "674", "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023JC020801", "kind": "doi", "id": "10.1029/2023JC020801", "ok": true, "reason": "saved", "pdf_url": "https://centaur.reading.ac.uk/117131/8/Manuscript_all_in_one.pdf"}
+{"index": "675", "link": "https://www.sciencedirect.com/science/article/pii/S0048969724049477", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "676", "link": "https://link.springer.com/article/10.1007/s10661-024-12610-5", "kind": "doi", "id": "10.1007/s10661-024-12610-5", "ok": true, "reason": "saved", "pdf_url": "https://www.researchsquare.com/article/rs-3238060/latest.pdf"}
+{"index": "679", "link": "https://www.nature.com/articles/s41561-024-01453-x", "kind": "nature", "id": "s41561-024-01453-x", "ok": false, "reason": "not written yet"}
+{"index": "680", "link": "https://doi.org/10.1016/j.cub.2024.06.076", "kind": "doi", "id": "10.1016/j.cub.2024.06.076", "ok": true, "reason": "saved", "pdf_url": "https://aura.abdn.ac.uk/bitstream/2164/23903/2/Wagner_etal_CB_Genome_Analysis_Reveals_VoR.pdf"}
+{"index": "683", "link": "https://www.nature.com/articles/s41467-024-46116-y", "kind": "nature", "id": "s41467-024-46116-y", "ok": false, "reason": "not written yet"}
+{"index": "685", "link": "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2024.1335463/full", "kind": "doi", "id": "10.3389/fvets.2024.1335463", "ok": true, "reason": "saved", "pdf_url": "https://public-pages-files-2025.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2024.1335463/pdf"}
+{"index": "686", "link": "https://www.who.int/news/item/01-02-2024-global-cancer-burden-growing--amidst-mounting-need-for-services", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "687", "link": "https://www.nejm.org/doi/pdf/10.1056/NEJMc2312556?articleTools=true", "kind": "doi", "id": "10.1056/NEJMc2312556", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "688", "link": "https://www.nature.com/articles/s43016-024-00967-2", "kind": "nature", "id": "s43016-024-00967-2", "ok": false, "reason": "not written yet"}
+{"index": "689", "link": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002723", "kind": "doi", "id": "10.1371/journal.pbio.3002723", "ok": false, "reason": "all 3 copies failed to download"}
+{"index": "692", "link": "https://www.nature.com/articles/s41588-024-01960-y", "kind": "nature", "id": "s41588-024-01960-y", "ok": false, "reason": "not written yet"}
+{"index": "693", "link": "https://www.science.org/doi/10.1126/science.adi6317", "kind": "doi", "id": "10.1126/science.adi6317", "ok": true, "reason": "saved", "pdf_url": "https://archimer.ifremer.fr/doc/00872/98412/118237.pdf"}
+{"index": "694", "link": "https://www.nature.com/articles/s41593-024-01594-7", "kind": "nature", "id": "s41593-024-01594-7", "ok": false, "reason": "not written yet"}
+{"index": "695", "link": "https://journals.sagepub.com/doi/10.1177/09567976241258146", "kind": "doi", "id": "10.1177/09567976241258146", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "696", "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(23)00181-1", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "697", "link": "https://doi.org/10.1371/journal.pone.0309908", "kind": "doi", "id": "10.1371/journal.pone.0309908", "ok": true, "reason": "saved", "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0309908&type=printable"}
+{"index": "699", "link": "https://onlinelibrary.wiley.com/doi/10.1111/lang.12645", "kind": "doi", "id": "10.1111/lang.12645", "ok": false, "reason": "no free copy found"}
+{"index": "700", "link": "https://www.pnas.org/doi/10.1073/pnas.2315722120", "kind": "doi", "id": "10.1073/pnas.2315722120", "ok": true, "reason": "saved", "pdf_url": "https://osf.io/hn3zm/download"}
+{"index": "701", "link": "https://www.cambridge.org/core/journals/antiquity/article/vasconic-inscription-on-a-bronze-hand-writing-and-rituality-in-the-iron-age-irulegi-settlement-in-the-ebro-valley/645A15DF3D725F83D62F3D1FB5DF83EC", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "702", "link": "https://www.nature.com/articles/s41586-024-08222-1", "kind": "nature", "id": "s41586-024-08222-1", "ok": false, "reason": "not written yet"}
+{"index": "703", "link": "https://doi.org/10.1038/s41561-024-01479-1", "kind": "nature", "id": "s41561-024-01479-1", "ok": false, "reason": "not written yet"}
+{"index": "704", "link": "https://www.nature.com/articles/s41586-024-07756-8", "kind": "nature", "id": "s41586-024-07756-8", "ok": false, "reason": "not written yet"}
+{"index": "705", "link": "https://www.journals.uchicago.edu/doi/10.1086/728105", "kind": "doi", "id": "10.1086/728105", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "706", "link": "https://onlinelibrary.wiley.com/doi/full/10.1111/mms.13119", "kind": "doi", "id": "10.1111/mms.13119", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "707", "link": "https://www.science.org/doi/10.1126/sciadv.adk6320", "kind": "doi", "id": "10.1126/sciadv.adk6320", "ok": true, "reason": "saved", "pdf_url": "https://hal.science/hal-04521168v1/document"}
+{"index": "709", "link": "https://royalsocietypublishing.org/doi/10.1098/rsbl.2024.0295", "kind": "doi", "id": "10.1098/rsbl.2024.0295", "ok": false, "reason": "all 3 copies failed to download"}
+{"index": "710", "link": "https://www.frontiersin.org/articles/10.3389/fvets.2024.1403068/full", "kind": "doi", "id": "10.3389/fvets.2024.1403068", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "711", "link": "https://doi.org/10.1002/spp2.1601", "kind": "doi", "id": "10.1002/spp2.1601", "ok": false, "reason": "no free copy found"}
+{"index": "712", "link": "https://academic.oup.com/bioscience/advance-article/doi/10.1093/biosci/biad120/7615104?login=false", "kind": "doi", "id": "10.1093/biosci/biad120/7615104", "ok": false, "reason": "doi doesn't exist"}
+{"index": "713", "link": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.14.021022", "kind": "doi", "id": "10.1103/PhysRevX.14.021022", "ok": true, "reason": "saved", "pdf_url": "https://pure.uva.nl/ws/files/230678870/Testing_the_Quantumness_of_Gravity_without_Entanglement.pdf"}
+{"index": "714", "link": "https://pubs.rsc.org/en/content/articlelanding/2024/ma/d3ma00619k", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "715", "link": "https://www.nature.com/articles/s41586-024-08149-7", "kind": "nature", "id": "s41586-024-08149-7", "ok": false, "reason": "not written yet"}
+{"index": "716", "link": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.171501", "kind": "doi", "id": "10.1103/PhysRevLett.132.171501", "ok": true, "reason": "saved", "pdf_url": "https://digital.csic.es/bitstream/10261/382564/1/PhysRevLett.132.171501.pdf"}
+{"index": "717", "link": "https://www.nature.com/articles/s41567-024-02542-9", "kind": "nature", "id": "s41567-024-02542-9", "ok": false, "reason": "not written yet"}
+{"index": "718", "link": "https://www.pnas.org/doi/10.1073/pnas.2408277121", "kind": "doi", "id": "10.1073/pnas.2408277121", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2404.14348"}
+{"index": "719", "link": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.110.024402", "kind": "doi", "id": "10.1103/PhysRevE.110.024402", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2401.11682"}
+{"index": "720", "link": "https://dx.doi.org/10.1103/PhysRevResearch.6.013227", "kind": "doi", "id": "10.1103/PhysRevResearch.6.013227", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2304.14388"}
+{"index": "721", "link": "https://www.nature.com/articles/s41586-023-06223-0", "kind": "nature", "id": "s41586-023-06223-0", "ok": false, "reason": "not written yet"}
+{"index": "722", "link": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.109.033304", "kind": "doi", "id": "10.1103/PhysRevA.109.033304", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2312.05341"}
+{"index": "723", "link": "https://www.pnas.org/doi/10.1073/pnas.2403200121", "kind": "doi", "id": "10.1073/pnas.2403200121", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "724", "link": "https://doi.org/10.1038/s44284-023-00011-7", "kind": "nature", "id": "s44284-023-00011-7", "ok": false, "reason": "not written yet"}
+{"index": "725", "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)00550-6/fulltext", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "726", "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4603146", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "727", "link": "https://journals.sagepub.com/doi/10.1177/20531680231193514", "kind": "doi", "id": "10.1177/20531680231193514", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "728", "link": "https://www.pnas.org/doi/10.1073/pnas.2312962120", "kind": "doi", "id": "10.1073/pnas.2312962120", "ok": true, "reason": "saved", "pdf_url": "https://elibrary.kubg.edu.ua/id/eprint/48022/1/M_Videiko_ta_in_PNAS_52_2023_FSHN.pdf"}
+{"index": "732", "link": "https://iopscience.iop.org/article/10.3847/1538-4357/ad2077", "kind": "doi", "id": "10.3847/1538-4357/ad2077", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2310.01725"}
+{"index": "733", "link": "https://www.nature.com/articles/s41586-024-08074-9", "kind": "nature", "id": "s41586-024-08074-9", "ok": false, "reason": "not written yet"}
+{"index": "734", "link": "https://academic.oup.com/mnras/article/527/1/35/7172075", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "735", "link": "https://www.science.org/doi/10.1126/sciadv.adn4650", "kind": "doi", "id": "10.1126/sciadv.adn4650", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2409.03925"}
+{"index": "736", "link": "https://www.nature.com/articles/s42005-024-01779-3", "kind": "nature", "id": "s42005-024-01779-3", "ok": false, "reason": "not written yet"}
+{"index": "737", "link": "https://www.science.org/doi/10.1126/science.adj0343", "kind": "doi", "id": "10.1126/science.adj0343", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2306.00647"}
+{"index": "738", "link": "https://arxiv.org/abs/2406.15136", "kind": "arxiv", "id": "2406.15136", "ok": false, "reason": "not written yet"}
+{"index": "739", "link": "https://www.nature.com/articles/s41561-024-01598-9", "kind": "nature", "id": "s41561-024-01598-9", "ok": false, "reason": "not written yet"}
+{"index": "740", "link": "https://doi.org/10.3389/frai.2024.1376042", "kind": "doi", "id": "10.3389/frai.2024.1376042", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "741", "link": "https://www.science.org/doi/10.1126/science.ade1696", "kind": "doi", "id": "10.1126/science.ade1696", "ok": false, "reason": "no free copy found"}
+{"index": "742", "link": "https://www.nature.com/articles/s41586-024-08040-5", "kind": "nature", "id": "s41586-024-08040-5", "ok": false, "reason": "not written yet"}
+{"index": "744", "link": "https://dl.acm.org/doi/10.1145/3613424.3614285", "kind": "doi", "id": "10.1145/3613424.3614285", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "745", "link": "https://dx.doi.org/10.1038/s41586-024-07564-0", "kind": "nature", "id": "s41586-024-07564-0", "ok": false, "reason": "not written yet"}
+{"index": "748", "link": "https://www.nature.com/articles/s41586-024-07566-y", "kind": "nature", "id": "s41586-024-07566-y", "ok": false, "reason": "not written yet"}
+{"index": "749", "link": "https://doi.org/10.1016/j.culher.2024.02.003", "kind": "doi", "id": "10.1016/j.culher.2024.02.003", "ok": true, "reason": "saved", "pdf_url": "https://uwo.scholaris.ca/bitstreams/9095b077-cef1-460c-b602-be57a7e97ea8/download"}
+{"index": "751", "link": "https://doi.org/10.1038/s44221-025-00404-z", "kind": "nature", "id": "s44221-025-00404-z", "ok": false, "reason": "not written yet"}
+{"index": "752", "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024JB030350", "kind": "doi", "id": "10.1029/2024JB030350", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "753", "link": "https://doi.org/10.1126/sciadv.abh2262", "kind": "doi", "id": "10.1126/sciadv.abh2262", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "755", "link": "https://www.nature.com/articles/s41561-021-00693-5", "kind": "nature", "id": "s41561-021-00693-5", "ok": false, "reason": "not written yet"}
+{"index": "758", "link": "https://www.nature.com/articles/s41586-024-08363-3", "kind": "nature", "id": "s41586-024-08363-3", "ok": false, "reason": "not written yet"}
+{"index": "759", "link": "https://doi.org/10.1038/s41559-025-02673-z", "kind": "nature", "id": "s41559-025-02673-z", "ok": false, "reason": "not written yet"}
+{"index": "761", "link": "https://doi.org/10.1038/s41551-025-01380-1", "kind": "nature", "id": "s41551-025-01380-1", "ok": false, "reason": "not written yet"}
+{"index": "762", "link": "https://doi.org/10.1038/s43587-025-00953-8", "kind": "nature", "id": "s43587-025-00953-8", "ok": false, "reason": "not written yet"}
+{"index": "763", "link": "https://doi.org/10.1038/s41467-025-56764-3", "kind": "nature", "id": "s41467-025-56764-3", "ok": false, "reason": "not written yet"}
+{"index": "764", "link": "https://www.neurology.org/doi/10.1212/WNL.0000000000213555", "kind": "doi", "id": "10.1212/WNL.0000000000213555", "ok": false, "reason": "doi doesn't exist"}
+{"index": "765", "link": "https://www.nature.com/articles/s41591-025-03578-x", "kind": "nature", "id": "s41591-025-03578-x", "ok": false, "reason": "not written yet"}
+{"index": "766", "link": "https://www.sciencedirect.com/science/article/pii/S2666337624000404", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "767", "link": "https://www.nature.com/articles/s41538-024-00364-w", "kind": "nature", "id": "s41538-024-00364-w", "ok": false, "reason": "not written yet"}
+{"index": "768", "link": "https://doi.org/10.1038/s41586-025-09662-z", "kind": "nature", "id": "s41586-025-09662-z", "ok": false, "reason": "not written yet"}
+{"index": "769", "link": "https://doi.org/10.7554/eLife.105649.3", "kind": "doi", "id": "10.7554/eLife.105649.3", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "770", "link": "https://doi.org/10.1002/advs.202503768", "kind": "doi", "id": "10.1002/advs.202503768", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "771", "link": "https://doi.org/10.1007/s10963-025-09200-9", "kind": "doi", "id": "10.1007/s10963-025-09200-9", "ok": true, "reason": "saved", "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10963-025-09200-9.pdf"}
+{"index": "774", "link": "https://doi.org/10.15184/aqy.2025.10139", "kind": "doi", "id": "10.15184/aqy.2025.10139", "ok": true, "reason": "saved", "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F00D6E3182A79B643ADC8994F2EA5818/S0003598X25101397a.pdf/div-class-title-west-african-ancestry-in-seventh-century-england-two-individuals-from-kent-and-dorset-div.pdf"}
+{"index": "775", "link": "https://doi.org/10.1098/rsbl.2025.0061", "kind": "doi", "id": "10.1098/rsbl.2025.0061", "ok": false, "reason": "no free copy found"}
+{"index": "778", "link": "https://doi.org/10.1016/j.jas.2025.106445", "kind": "doi", "id": "10.1016/j.jas.2025.106445", "ok": true, "reason": "saved", "pdf_url": "https://centaur.reading.ac.uk/127376/11/1-s2.0-S0305440325002948-main.pdf"}
+{"index": "779", "link": "https://onlinelibrary.wiley.com/doi/10.1111/ojoa.12316", "kind": "doi", "id": "10.1111/ojoa.12316", "ok": false, "reason": "no free copy found"}
+{"index": "781", "link": "https://doi.org/10.1126/sciadv.adq7275", "kind": "doi", "id": "10.1126/sciadv.adq7275", "ok": false, "reason": "all 3 copies failed to download"}
+{"index": "782", "link": "http://www.science.org/doi/10.1126/science.adq7100?adobe_mc=MCMID=91196085935417329474603991401538090131|MCORGID=242B6472541199F70A4C98A6%40AdobeOrg|TS=1738813669", "kind": "doi", "id": "10.1126/science.adq7100", "ok": false, "reason": "no free copy found"}
+{"index": "783", "link": "https://doi.org/10.1111/eth.70013", "kind": "doi", "id": "10.1111/eth.70013", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "784", "link": "https://doi.org/10.1098/rspb.2022.1002", "kind": "doi", "id": "10.1098/rspb.2022.1002", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "785", "link": "https://doi.org/10.1029/2025GL118279", "kind": "doi", "id": "10.1029/2025GL118279", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "786", "link": "https://www.science.org/doi/10.1126/sciadv.adq0645", "kind": "doi", "id": "10.1126/sciadv.adq0645", "ok": true, "reason": "saved", "pdf_url": "https://hal.science/hal-05188761/document"}
+{"index": "787", "link": "https://dx.doi.org/10.1038/s41586-025-09634-3", "kind": "nature", "id": "s41586-025-09634-3", "ok": false, "reason": "not written yet"}
+{"index": "788", "link": "https://doi.org/10.1029/2024GB008457", "kind": "doi", "id": "10.1029/2024GB008457", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "789", "link": "https://doi.org/10.1101/2025.04.13.648584", "kind": "doi", "id": "10.1101/2025.04.13.648584", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "790", "link": "https://doi.org/10.1103/h2q7-kn3v", "kind": "doi", "id": "10.1103/h2q7-kn3v", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2503.11758"}
+{"index": "791", "link": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/forced-changes-only-a-new-take-on-the-law-of-inertia/3B1DE948FEEC58CD6EB3627F7976CB8F", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "792", "link": "https://www.nature.com/articles/s41567-024-02678-8", "kind": "nature", "id": "s41567-024-02678-8", "ok": false, "reason": "not written yet"}
+{"index": "793", "link": "https://doi.org/10.1103/hb3c-dk28", "kind": "doi", "id": "10.1103/hb3c-dk28", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2504.13071"}
+{"index": "795", "link": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.084101", "kind": "doi", "id": "10.1103/PhysRevLett.134.084101", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2405.11810"}
+{"index": "796", "link": "https://pubs.aip.org/aip/adv/article/15/4/045035/3345217/Is-gravity-evidence-of-a-computational-universe", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "798", "link": "https://www.nature.com/articles/s41598-025-87323-x", "kind": "nature", "id": "s41598-025-87323-x", "ok": false, "reason": "not written yet"}
+{"index": "800", "link": "https://doi.org/10.1103/nwgd-g3zl", "kind": "doi", "id": "10.1103/nwgd-g3zl", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2503.10755"}
+{"index": "802", "link": "https://www.nature.com/articles/s41562-024-02090-5", "kind": "nature", "id": "s41562-024-02090-5", "ok": false, "reason": "not written yet"}
+{"index": "805", "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0312354", "kind": "doi", "id": "10.1371/journal.pone.0312354", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "806", "link": "https://doi.org/10.1038/s41558-025-02325-x", "kind": "nature", "id": "s41558-025-02325-x", "ok": false, "reason": "not written yet"}
+{"index": "807", "link": "https://doi.org/10.1038/s43016-025-01173-4", "kind": "nature", "id": "s43016-025-01173-4", "ok": false, "reason": "not written yet"}
+{"index": "808", "link": "https://doi.org/10.1038/s41467-025-61561-z", "kind": "nature", "id": "s41467-025-61561-z", "ok": false, "reason": "not written yet"}
+{"index": "809", "link": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024JA033504", "kind": "doi", "id": "10.1029/2024JA033504", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "810", "link": "https://arxiv.org/pdf/2510.01215", "kind": "arxiv", "id": "2510.01215", "ok": false, "reason": "not written yet"}
+{"index": "811", "link": "https://doi.org/10.1071/RS19002", "kind": "doi", "id": "10.1071/RS19002", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "812", "link": "https://www.nature.com/articles/s41550-025-02507-9", "kind": "nature", "id": "s41550-025-02507-9", "ok": false, "reason": "not written yet"}
+{"index": "813", "link": "https://doi.org/10.1126/sciadv.ady9068", "kind": "doi", "id": "10.1126/sciadv.ady9068", "ok": true, "reason": "saved", "pdf_url": "https://pureadmin.qub.ac.uk/ws/files/668334478/Detectent.pdf"}
+{"index": "814", "link": "https://www.nature.com/articles/s41550-022-01812-x", "kind": "nature", "id": "s41550-022-01812-x", "ok": false, "reason": "not written yet"}
+{"index": "815", "link": "https://doi.org/10.1029/2024GH001213", "kind": "doi", "id": "10.1029/2024GH001213", "ok": false, "reason": "all 3 copies failed to download"}
+{"index": "816", "link": "https://doi.org/10.48550/arXiv.2509.01647", "kind": "doi", "id": "10.48550/arXiv.2509.01647", "ok": true, "reason": "saved", "pdf_url": "https://iopscience.iop.org/article/10.3847/2041-8213/ae1232/pdf"}
+{"index": "817", "link": "https://doi.org/10.1051/0004-6361/202453479", "kind": "doi", "id": "10.1051/0004-6361/202453479", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2504.08892"}
+{"index": "818", "link": "https://doi.org/10.1038/s43247-025-02960-4", "kind": "nature", "id": "s43247-025-02960-4", "ok": false, "reason": "not written yet"}
+{"index": "820", "link": "https://doi.org/10.1038/s41587-025-02867-7", "kind": "nature", "id": "s41587-025-02867-7", "ok": false, "reason": "not written yet"}
+{"index": "821", "link": "http://cell.com/trends/biotechnology/fulltext/S0167-7799(25)00085-X", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "824", "link": "https://doi.org/10.1016/j.cell.2025.02.001", "kind": "doi", "id": "10.1016/j.cell.2025.02.001", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "825", "link": "https://doi.org/10.1016/j.mtcomm.2025.112093", "kind": "doi", "id": "10.1016/j.mtcomm.2025.112093", "ok": false, "reason": "no free copy found"}
+{"index": "826", "link": "https://www.doi.org/10.1039/d4tc04333b", "kind": "doi", "id": "10.1039/d4tc04333b", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "827", "link": "https://doi.org/10.48550/arXiv.2509.14260", "kind": "doi", "id": "10.48550/arXiv.2509.14260", "ok": true, "reason": "saved", "pdf_url": "https://arxiv.org/pdf/2509.14260"}
+{"index": "828", "link": "https://doi.org/10.1016/j.atmosres.2025.108661", "kind": "doi", "id": "10.1016/j.atmosres.2025.108661", "ok": false, "reason": "no free copy found"}
+{"index": "830", "link": "https://doi.org/10.1073/pnas.2523388123", "kind": "doi", "id": "10.1073/pnas.2523388123", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "831", "link": "https://doi.org/10.1126/science.aef3177", "kind": "doi", "id": "10.1126/science.aef3177", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "832", "link": "https://doi.org/10.1126/sciadv.adt7125", "kind": "doi", "id": "10.1126/sciadv.adt7125", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "833", "link": "https://doi.org/10.1002/adma.202509842", "kind": "doi", "id": "10.1002/adma.202509842", "ok": false, "reason": "no free copy found"}
+{"index": "835", "link": "https://doi.org/10.1038/s41467-025-68182-6", "kind": "nature", "id": "s41467-025-68182-6", "ok": false, "reason": "not written yet"}
+{"index": "836", "link": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2025.1721533/full", "kind": "doi", "id": "10.3389/fevo.2025.1721533", "ok": true, "reason": "saved", "pdf_url": "https://public-pages-files-2025.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2025.1721533/pdf"}
+{"index": "838", "link": "https://doi.org/10.1038/s41586-025-09873-4", "kind": "nature", "id": "s41586-025-09873-4", "ok": false, "reason": "not written yet"}
+{"index": "839", "link": "https://doi.org/10.1037/bul0000492", "kind": "doi", "id": "10.1037/bul0000492", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "840", "link": "https://doi.org/10.1038/s41591-026-04219-7", "kind": "nature", "id": "s41591-026-04219-7", "ok": false, "reason": "not written yet"}
+{"index": "841", "link": "https://doi.org/10.1016/j.cpan.2025.03.005", "kind": "doi", "id": "10.1016/j.cpan.2025.03.005", "ok": false, "reason": "no free copy found"}
+{"index": "842", "link": "https://doi.org/10.1210/clinem/dgag027", "kind": "doi", "id": "10.1210/clinem/dgag027", "ok": false, "reason": "no free copy found"}
+{"index": "843", "link": "https://doi.org/10.1038/s41590-025-02412-3", "kind": "nature", "id": "s41590-025-02412-3", "ok": false, "reason": "not written yet"}
+{"index": "844", "link": "https://www.sciencedirect.com/science/article/pii/S2352771425002514", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "846", "link": "http://www.science.org/doi/10.1126/science.aea6774", "kind": "doi", "id": "10.1126/science.aea6774", "ok": false, "reason": "no free copy found"}
+{"index": "847", "link": "https://doi.org/10.1126/sciadv.adv0130", "kind": "doi", "id": "10.1126/sciadv.adv0130", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "848", "link": "https://doi.org/10.1016/j.jas.2026.106490", "kind": "doi", "id": "10.1016/j.jas.2026.106490", "ok": false, "reason": "no free copy found"}
+{"index": "851", "link": "https://doi.org/10.1016/j.quaint.2025.110087", "kind": "doi", "id": "10.1016/j.quaint.2025.110087", "ok": false, "reason": "no free copy found"}
+{"index": "852", "link": "https://news.osu.edu/breathe-dont-vent-turning-down-the-heat-is-key-to-managing-anger/", "kind": "none", "id": null, "ok": false, "reason": "not written yet"}
+{"index": "853", "link": "https://doi.org/10.1093/pnasnexus/pgaf362", "kind": "doi", "id": "10.1093/pnasnexus/pgaf362", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "854", "link": "https://doi.org/10.1126/sciadv.adz3281", "kind": "doi", "id": "10.1126/sciadv.adz3281", "ok": false, "reason": "all 1 copies failed to download"}
+{"index": "856", "link": "https://doi.org/10.1038/s41586-025-09914-y", "kind": "nature", "id": "s41586-025-09914-y", "ok": false, "reason": "not written yet"}
+{"index": "857", "link": "https://doi.org/10.5852/cr-palevol2026v25a3", "kind": "doi", "id": "10.5852/cr-palevol2026v25a3", "ok": true, "reason": "saved", "pdf_url": "https://hal.science/hal-05550605v1/document"}
+{"index": "858", "link": "https://doi.org/10.1126/science.aeb2407", "kind": "doi", "id": "10.1126/science.aeb2407", "ok": false, "reason": "no free copy found"}
+{"index": "859", "link": "https://doi.org/10.1002/ece3.72371", "kind": "doi", "id": "10.1002/ece3.72371", "ok": false, "reason": "all 2 copies failed to download"}
+{"index": "860", "link": "https://doi.org/10.3389/fmars.2024.1464095", "kind": "doi", "id": "10.3389/fmars.2024.1464095", "ok": true, "reason": "saved", "pdf_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1464095/pdf"}
+{"index": "861", "link": "https://doi.org/10.1038/s41559-025-02960-9", "kind": "nature", "id": "s41559-025-02960-9", "ok": false, "reason": "not written yet"}
