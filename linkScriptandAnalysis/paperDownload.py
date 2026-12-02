@@ -1,3 +1,5 @@
+from dotenv import load_dotenv
+load_dotenv()
 from handler import arxivHandle, doiHandle, natureHandle, genericHandle
 import json
 import re

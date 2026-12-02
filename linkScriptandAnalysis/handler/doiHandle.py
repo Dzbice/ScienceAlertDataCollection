@@ -1,23 +1,27 @@
 import requests
+import time
+import os
 
+EMAIL = os.environ.get("SCIALERT_EMAIL","")
 
-HEADERS = {"User-Agent": "ScienceAlertDataCollection/0.1 (mailto:you@school.edu)"}
+HEADERS = {"User-Agent": f"ScienceAlertDataCollection/0.1 (mailto:{EMAIL})"}
 
 def download_pdf(url, path):
+    time.sleep(1)
     try:
         response = requests.get(url, headers=HEADERS, timeout=10)
     except requests.exceptions.Timeout:
-        return False, "timeout"
+        return {"ok": False, "reason": "timeout"}
     except requests.exceptions.RequestException as e:
-        return False, f"request error: {e}"
+        return {"ok": False, "reason": f"request error: {e}"}
     if response.status_code != 200:
-        return False, f"status {response.status_code}"
+        return {"ok": False, "reason": f"status {response.status_code}"}
     if b"%PDF" not in response.content[:1024]:
         content_type = response.headers.get("Content-Type", "?")
-        return False, f"not a PDF ({content_type})"
+        return {"ok": False, "reason": f"not a PDF ({content_type})"}
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(response.content)
-    return True, "saved"
+    return {"ok": True, "reason": "saved"}
 
 
 def get_pdf_urls(doi):
@@ -64,6 +68,8 @@ def handler(doi, path):
 
     urls = get_pdf_urls(doi)
     reasons = []
+    if not urls:
+        return {"ok": False, "reason": "no free copy found"}
     for url in urls:
         ok, why = download_pdf(url, path)
         if ok:
